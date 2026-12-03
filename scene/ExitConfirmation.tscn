@@ -2,6 +2,24 @@
 
 [ext_resource type="Script" uid="uid://cpdux6dh2pc4q" path="res://scripts/exit_confirmation.gd" id="1_bp16t"]
 
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_bp16t"]
+bg_color = Color(0.13636833, 0.5583064, 0.28701827, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_dq80s"]
+bg_color = Color(0.09803922, 0.4509804, 0.22745098, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_35ydq"]
+bg_color = Color(0.20784314, 0.7254902, 0.39607844, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_2tyy3"]
+bg_color = Color(0.7882353, 0.21176471, 0.21176471, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_m6s1g"]
+bg_color = Color(0.59607846, 0.15294118, 0.15294118, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_q4cuw"]
+bg_color = Color(0.8901961, 0.29411766, 0.29411766, 1)
+
 [node name="ExitConfirmation" type="Control" unique_id=1708188303]
 layout_mode = 3
 anchors_preset = 15
@@ -11,54 +29,63 @@ grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("1_bp16t")
 
-[node name="Background" type="ColorRect" parent="." unique_id=63772557]
+[node name="Background" type="ColorRect" parent="." unique_id=1306813377]
+layout_mode = 0
+offset_left = -2414.0
+offset_top = -556.0
+offset_right = 1586.0
+offset_bottom = 644.0
+scale = Vector2(1.5, 1.5)
+color = Color(0, 0, 0, 0.3529412)
+
+[node name="CenterContainer" type="CenterContainer" parent="." unique_id=1135223110]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
+offset_right = 0.00012207031
+offset_bottom = 6.1035156e-05
 grow_horizontal = 2
 grow_vertical = 2
 
-[node name="CenterContainer" type="CenterContainer" parent="Background" unique_id=1135223110]
-layout_mode = 1
-anchors_preset = 15
-anchor_right = 1.0
-anchor_bottom = 1.0
-grow_horizontal = 2
-grow_vertical = 2
-
-[node name="PanelContainer" type="PanelContainer" parent="Background/CenterContainer" unique_id=198952431]
+[node name="PanelContainer" type="PanelContainer" parent="CenterContainer" unique_id=198952431]
 custom_minimum_size = Vector2(420, 190)
 layout_mode = 2
 
-[node name="VBoxContainer" type="VBoxContainer" parent="Background/CenterContainer/PanelContainer" unique_id=2048215597]
+[node name="VBoxContainer" type="VBoxContainer" parent="CenterContainer/PanelContainer" unique_id=2048215597]
 layout_mode = 2
 theme_override_constants/separation = 15
 alignment = 1
 
-[node name="Title" type="Label" parent="Background/CenterContainer/PanelContainer/VBoxContainer" unique_id=2027900644]
+[node name="Title" type="Label" parent="CenterContainer/PanelContainer/VBoxContainer" unique_id=2027900644]
 layout_mode = 2
 text = "Выход из гонки"
 horizontal_alignment = 1
 vertical_alignment = 1
 
-[node name="Message" type="Label" parent="Background/CenterContainer/PanelContainer/VBoxContainer" unique_id=398985977]
+[node name="Message" type="Label" parent="CenterContainer/PanelContainer/VBoxContainer" unique_id=398985977]
 layout_mode = 2
 text = "Вы уверены, что хотите покинуть гонку?"
 horizontal_alignment = 1
 autowrap_mode = 2
 
-[node name="HBoxContainer" type="HBoxContainer" parent="Background/CenterContainer/PanelContainer/VBoxContainer" unique_id=1575477887]
+[node name="HBoxContainer" type="HBoxContainer" parent="CenterContainer/PanelContainer/VBoxContainer" unique_id=1575477887]
 layout_mode = 2
 theme_override_constants/separation = 20
 alignment = 1
 
-[node name="YesButton" type="Button" parent="Background/CenterContainer/PanelContainer/VBoxContainer/HBoxContainer" unique_id=1865595773]
+[node name="YesButton" type="Button" parent="CenterContainer/PanelContainer/VBoxContainer/HBoxContainer" unique_id=1865595773]
 custom_minimum_size = Vector2(120, 40)
 layout_mode = 2
+theme_override_styles/normal = SubResource("StyleBoxFlat_bp16t")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_dq80s")
+theme_override_styles/hover = SubResource("StyleBoxFlat_35ydq")
 text = "Да"
 
-[node name="NoButton" type="Button" parent="Background/CenterContainer/PanelContainer/VBoxContainer/HBoxContainer" unique_id=523180501]
+[node name="NoButton" type="Button" parent="CenterContainer/PanelContainer/VBoxContainer/HBoxContainer" unique_id=523180501]
 custom_minimum_size = Vector2(120, 40)
 layout_mode = 2
+theme_override_styles/normal = SubResource("StyleBoxFlat_2tyy3")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_m6s1g")
+theme_override_styles/hover = SubResource("StyleBoxFlat_q4cuw")
 text = "Нет"

@@ -1009,28 +1009,31 @@ func _format_race_time(seconds: float) -> String:
 	var hundredths: int = int((seconds - floorf(seconds)) * 100.0)
 	return "%02d:%02d.%02d" % [minutes, whole_seconds, hundredths]
 
+
 func _on_back_button_pressed() -> void:
-	# Не создаём второе окно, если оно уже открыто
-	if get_node_or_null("ExitConfirmation") != null:
+	if get_node_or_null("ExitConfirmationLayer") != null:
 		return
 
-	# Ставим гонку на паузу
 	get_tree().paused = true
 
-	# Создаём окно подтверждения
+	# Создаём отдельный слой интерфейса поверх гонки
+	var confirmation_layer = CanvasLayer.new()
+	confirmation_layer.name = "ExitConfirmationLayer"
+	confirmation_layer.layer = 100
+	confirmation_layer.process_mode = Node.PROCESS_MODE_ALWAYS
+	add_child(confirmation_layer)
+
+	# Создаём окно подтверждения внутри этого слоя
 	var confirmation = preload("res://scene/ExitConfirmation.tscn").instantiate()
+	confirmation_layer.add_child(confirmation)
 
-	# Добавляем окно на сцену
-	add_child(confirmation)
-
-	# Подключаем сигналы кнопок
 	confirmation.confirmed.connect(_on_exit_confirmed)
 	confirmation.cancelled.connect(_on_exit_cancelled)
 
 
 func _on_exit_confirmed() -> void:
 	get_tree().paused = false
-	get_tree().change_scene_to_file("res://scene/garage.tscn")
+	get_tree().change_scene_to_file("res://scene/os_menu.tscn")
 
 
 func _on_exit_cancelled() -> void:

@@ -24,9 +24,9 @@ func _ready() -> void:
 
 func _on_yes_pressed() -> void:
 	confirmed.emit()
-	queue_free()
+	get_parent().queue_free()
 
 
 func _on_no_pressed() -> void:
 	cancelled.emit()
-	queue_free()
+	get_parent().queue_free()
