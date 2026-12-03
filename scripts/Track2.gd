@@ -1010,4 +1010,28 @@ func _format_race_time(seconds: float) -> String:
 	return "%02d:%02d.%02d" % [minutes, whole_seconds, hundredths]
 
 func _on_back_button_pressed() -> void:
-	get_tree().change_scene_to_file("res://scene/os_menu.tscn")
+	# Не создаём второе окно, если оно уже открыто
+	if get_node_or_null("ExitConfirmation") != null:
+		return
+
+	# Ставим гонку на паузу
+	get_tree().paused = true
+
+	# Создаём окно подтверждения
+	var confirmation = preload("res://scene/ExitConfirmation.tscn").instantiate()
+
+	# Добавляем окно на сцену
+	add_child(confirmation)
+
+	# Подключаем сигналы кнопок
+	confirmation.confirmed.connect(_on_exit_confirmed)
+	confirmation.cancelled.connect(_on_exit_cancelled)
+
+
+func _on_exit_confirmed() -> void:
+	get_tree().paused = false
+	get_tree().change_scene_to_file("res://scene/garage.tscn")
+
+
+func _on_exit_cancelled() -> void:
+	get_tree().paused = false

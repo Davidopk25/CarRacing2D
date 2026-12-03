@@ -1,0 +1,64 @@
+[gd_scene format=3 uid="uid://dveq8o3ojk30p"]
+
+[ext_resource type="Script" uid="uid://cpdux6dh2pc4q" path="res://scripts/exit_confirmation.gd" id="1_bp16t"]
+
+[node name="ExitConfirmation" type="Control" unique_id=1708188303]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_bp16t")
+
+[node name="Background" type="ColorRect" parent="." unique_id=63772557]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="CenterContainer" type="CenterContainer" parent="Background" unique_id=1135223110]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="PanelContainer" type="PanelContainer" parent="Background/CenterContainer" unique_id=198952431]
+custom_minimum_size = Vector2(420, 190)
+layout_mode = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Background/CenterContainer/PanelContainer" unique_id=2048215597]
+layout_mode = 2
+theme_override_constants/separation = 15
+alignment = 1
+
+[node name="Title" type="Label" parent="Background/CenterContainer/PanelContainer/VBoxContainer" unique_id=2027900644]
+layout_mode = 2
+text = "Выход из гонки"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Message" type="Label" parent="Background/CenterContainer/PanelContainer/VBoxContainer" unique_id=398985977]
+layout_mode = 2
+text = "Вы уверены, что хотите покинуть гонку?"
+horizontal_alignment = 1
+autowrap_mode = 2
+
+[node name="HBoxContainer" type="HBoxContainer" parent="Background/CenterContainer/PanelContainer/VBoxContainer" unique_id=1575477887]
+layout_mode = 2
+theme_override_constants/separation = 20
+alignment = 1
+
+[node name="YesButton" type="Button" parent="Background/CenterContainer/PanelContainer/VBoxContainer/HBoxContainer" unique_id=1865595773]
+custom_minimum_size = Vector2(120, 40)
+layout_mode = 2
+text = "Да"
+
+[node name="NoButton" type="Button" parent="Background/CenterContainer/PanelContainer/VBoxContainer/HBoxContainer" unique_id=523180501]
+custom_minimum_size = Vector2(120, 40)
+layout_mode = 2
+text = "Нет"

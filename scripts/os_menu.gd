@@ -4,6 +4,10 @@ var settings_scene = preload("res://scene/settings.tscn")
 var track_scene = preload("res://scene/track.tscn")
 var garage_scene = preload("res://scene/garage.tscn")
 
+var track1_scene = preload("res://scene/Track1.tscn")
+var track2_scene = preload("res://scene/Track2.tscn")
+var track3_scene = preload("res://scene/Track3.tscn")
+
 var current_car: int = 0
 
 
@@ -183,3 +187,14 @@ func _on_engine_4_mouse_entered() -> void:
 	$Stats/Braking_bar.value = Global.all_cars[current_car]["braking"]["stats"] + Global.all_prices[current_car]["braking"]["upgrate"]
 func _on_engine_4_mouse_exited() -> void:
 	$Stats/Braking_bar.value = 0
+
+func _on_race_pressed() -> void:
+	match Global.selected_track_index:
+		0:
+			get_tree().change_scene_to_packed(track1_scene)
+		1:
+			get_tree().change_scene_to_packed(track2_scene)
+		2:
+			get_tree().change_scene_to_packed(track3_scene)
+		_:
+			print("Unknown track index: ", Global.selected_track_index)
