@@ -131,12 +131,16 @@ var race_time: float = 0.0
 var race_running: bool = false
 var top_speed_reached: float = 0.0
 var finish_counter: int = 0
+var lap_start_time: float = 0.0
+var best_lap_time: float = 0.0
+var results_opened: bool = false
 
 func _ready() -> void:
 	randomize()
 	Global.load_car()
 	Global.load_CARS()
 	Global.load_user()
+	Global.race_result.clear()
 
 	total_laps = randi_range(3, 7) if randomize_laps_each_race else clampi(total_laps, 3, 7)
 
@@ -519,6 +523,7 @@ func _process(delta: float) -> void:
 
 	_update_race_positions()
 	_update_hud(player)
+	_try_open_results()
 
 func _try_trigger_boost(r: RacerData) -> void:
 	if r.finished or r.boost_cooldown_timer > 0.0:
@@ -959,6 +964,12 @@ func _handle_lap_crossing(r: RacerData) -> void:
 		return
 	r.lap_progress_accum = 0.0
 
+	if r.is_player:
+		var completed_lap_time: float = race_time - lap_start_time
+		if completed_lap_time > 0.0 and (best_lap_time <= 0.0 or completed_lap_time < best_lap_time):
+			best_lap_time = completed_lap_time
+		lap_start_time = race_time
+
 	if r.lap < total_laps:
 		r.lap += 1
 		if r.is_player and lap_label != null:
@@ -976,9 +987,92 @@ func _handle_lap_crossing(r: RacerData) -> void:
 			_award_player_for_position(r.finish_order)
 
 func _award_player_for_position(pos: int) -> void:
-	var rewards: Dictionary = {1: 1500, 2: 900, 3: 600, 4: 350, 5: 200}
-	Global.player_gold += int(rewards.get(pos, 150))
+	# Базовые выплаты и бонус за победу растут вместе со сложностью трассы.
+	var base_rewards: Array[int] = [1500, 3500, 8000]
+	var first_place_bonuses: Array[int] = [1000, 2500, 7000]
+	var track_names: Array[String] = ["Diam", "Russian Plain", "Mt. Fuji"]
+	var base_xp_by_track: Array[int] = [100, 200, 300]
+	var track_index: int = clampi(Global.selected_track_index, 0, 2)
+
+	var base_reward: int = base_rewards[track_index]
+	var first_bonus: int = first_place_bonuses[track_index]
+	var place_multiplier: float = 1.0
+	match pos:
+		1:
+			place_multiplier = 1.0
+		2:
+			place_multiplier = 0.6
+		3:
+			place_multiplier = 0.4
+		4:
+			place_multiplier = 0.2
+		_:
+			place_multiplier = 0.1
+	var place_reward: int = roundi(float(first_bonus) * place_multiplier)
+	var total_reward: int = base_reward + place_reward
+	var old_balance: int = Global.player_gold
+	Global.player_gold += total_reward
+
+	# XP: участие + позиция + личный рекорд круга на этой трассе.
+	var base_xp: int = base_xp_by_track[track_index]
+	var placement_xp: int = 150 if pos == 1 else (100 if pos <= 3 else 50)
+	var record_key: String = str(track_index)
+	var previous_record: float = float(Global.track_best_lap_times.get(record_key, 0.0))
+	var new_personal_record: bool = best_lap_time > 0.0 and (previous_record <= 0.0 or best_lap_time < previous_record)
+	var record_xp: int = 100 if new_personal_record else 0
+	var total_xp: int = base_xp + placement_xp + record_xp
+	if new_personal_record:
+		Global.track_best_lap_times[record_key] = best_lap_time
+	Global.add_player_xp(total_xp)
 	Global.save_user()
+
+	Global.race_result = {
+		"track_name": track_names[track_index],
+		"total_time": _format_race_time(race_time),
+		"fastest_lap": _format_race_time(best_lap_time) if best_lap_time > 0.0 else "--:--.--",
+		"position": pos,
+		"opponent_count": maxi(racers.size() - 1, 0),
+		"base_reward": base_reward,
+		"place_reward": place_reward,
+		"total_reward": total_reward,
+		"balance_before": old_balance,
+		"balance_after": Global.player_gold,
+		"base_xp": base_xp,
+		"placement_xp": placement_xp,
+		"record_xp": record_xp,
+		"total_xp": total_xp,
+		"xp_total": Global.player_xp,
+		"player_level": Global.player_level,
+		"personal_record": new_personal_record,
+		"personal_best_lap": _format_race_time(best_lap_time) if best_lap_time > 0.0 else "--:--.--"
+	}
+
+func _try_open_results() -> void:
+	if results_opened:
+		return
+	var all_finished: bool = true
+	var all_stopped: bool = true
+	for racer in racers:
+		if not racer.finished:
+			all_finished = false
+		if racer.current_speed > 3.0:
+			all_stopped = false
+	if all_finished and all_stopped and not Global.race_result.is_empty():
+		results_opened = true
+		race_running = false
+		var opponents: Array[Dictionary] = []
+		for racer in racers:
+			if not racer.is_player:
+				opponents.append({
+					"name": "BOT %d" % (racer.finish_order if racer.finish_order > 0 else opponents.size() + 1),
+					"position": racer.finish_order
+				})
+		opponents.sort_custom(func(a: Dictionary, b: Dictionary) -> bool:
+			return int(a["position"]) < int(b["position"])
+		)
+		Global.race_result["opponents"] = opponents
+		get_tree().change_scene_to_file("res://scene/result.tscn")
+
 
 func _update_hud(player: RacerData) -> void:
 	if player == null:

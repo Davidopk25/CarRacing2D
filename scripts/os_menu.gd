@@ -189,6 +189,8 @@ func _on_engine_4_mouse_exited() -> void:
 	$Stats/Braking_bar.value = 0
 
 func _on_race_pressed() -> void:
+	if not Global.is_track_unlocked(Global.selected_track_index):
+		return
 	match Global.selected_track_index:
 		0:
 			get_tree().change_scene_to_packed(track1_scene)
