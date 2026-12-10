@@ -16,11 +16,15 @@ var fps_enabled: bool = false
 
 var player_gold: int = 0
 var player_diamonds: int = 0
+var player_xp: int = 0
+var player_level: int = 1
+var track_best_lap_times: Dictionary = {}
 
 var selected_track_index: int = 0
 var selected_car_index: int = 0
 var all_cars = []
 var all_prices = []
+var race_result: Dictionary = {}
 
 
 func _ready() -> void:
@@ -178,6 +182,9 @@ func save_user():
 	var file = ConfigFile.new()
 	file.set_value("player", "money", player_gold)
 	file.set_value("player", "diamonds", player_diamonds)
+	file.set_value("player", "xp", player_xp)
+	file.set_value("player", "level", player_level)
+	file.set_value("player", "track_best_lap_times", track_best_lap_times)
 	file.save(USER_PATH)
 
 func load_user():
@@ -190,13 +197,42 @@ func load_user():
 			player_gold = 0
 			
 		if file.get_value("player", "diamonds") != null:
-			player_diamonds = file.get_value("player", "diamonds")
+			player_diamonds = int(file.get_value("player", "diamonds"))
 		else:
 			player_diamonds = 0
-	
+		player_xp = int(file.get_value("player", "xp", 0))
+		track_best_lap_times = file.get_value("player", "track_best_lap_times", {})
+		player_level = _calculate_level(player_xp)
 	else:
 		player_gold = 0
 		player_diamonds = 0
+		player_xp = 0
+		player_level = 1
+		track_best_lap_times = {}
+
+func _calculate_level(total_xp: int) -> int:
+	var level: int = 1
+	var xp_spent: int = 0
+	while total_xp >= xp_spent + level * 250:
+		xp_spent += level * 250
+		level += 1
+	return level
+
+func add_player_xp(amount: int) -> void:
+	player_xp += maxi(amount, 0)
+	player_level = _calculate_level(player_xp)
+	save_user()
+
+func is_track_unlocked(track_index: int) -> bool:
+	match track_index:
+		0:
+			return true
+		1:
+			return player_level >= 10
+		2:
+			return player_level >= 25
+		_:
+			return false
 
 
 func save_prices():
