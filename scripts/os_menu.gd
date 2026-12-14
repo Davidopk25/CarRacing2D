@@ -90,7 +90,7 @@ func _update_track():
 
 func _on_engine_pressed() -> void:
 	if Global.all_cars[current_car]["speed"]["lvl"] < 10:
-		if Global.player_gold >= Global.all_prices[current_car]["speed"]["price"]:
+		if Global.player_gold >= Global.all_prices[current_car]["speed"]["price"] * (Global.all_prices[current_car]["inflation"]**Global.all_cars[current_car]["speed"]["lvl"]):
 		
 			#currentprice = price*(inflation ** lvl)
 			Global.player_gold = Global.player_gold - Global.all_prices[current_car]["speed"]["price"] * (Global.all_prices[current_car]["inflation"]**Global.all_cars[current_car]["speed"]["lvl"])
@@ -103,12 +103,13 @@ func _on_engine_pressed() -> void:
 			_show_money()
 			_show_upgrates()
 			
+			Global.save_user()
 			Global.save_CARS()
 
 
 func _on_chassis_pressed() -> void:
 	if Global.all_cars[current_car]["acceleration"]["lvl"] < 10:
-		if Global.player_gold >= Global.all_prices[current_car]["acceleration"]["price"]:
+		if Global.player_gold >= Global.all_prices[current_car]["acceleration"]["price"] * (Global.all_prices[current_car]["inflation"]**Global.all_cars[current_car]["acceleration"]["lvl"]):
 		
 			#currentprice = price*(inflation ** lvl)
 			Global.player_gold = Global.player_gold - Global.all_prices[current_car]["acceleration"]["price"] * (Global.all_prices[current_car]["inflation"]**Global.all_cars[current_car]["acceleration"]["lvl"])
@@ -121,12 +122,13 @@ func _on_chassis_pressed() -> void:
 			_show_money()
 			_show_upgrates()
 			
+			Global.save_user()
 			Global.save_CARS()
 
 
 func _on_brakes_pressed() -> void:
 	if Global.all_cars[current_car]["management"]["lvl"] < 10:
-		if Global.player_gold >= Global.all_prices[current_car]["management"]["price"]:
+		if Global.player_gold >= Global.all_prices[current_car]["management"]["price"] * (Global.all_prices[current_car]["inflation"]**Global.all_cars[current_car]["management"]["lvl"]):
 		
 			#currentprice = price*(inflation ** lvl)
 			Global.player_gold = Global.player_gold - Global.all_prices[current_car]["management"]["price"] * (Global.all_prices[current_car]["inflation"]**Global.all_cars[current_car]["management"]["lvl"])
@@ -139,12 +141,13 @@ func _on_brakes_pressed() -> void:
 			_show_money()
 			_show_upgrates()
 			
+			Global.save_user()
 			Global.save_CARS()
 
 
 func _on_gearbox_pressed() -> void:
 	if Global.all_cars[current_car]["braking"]["lvl"] < 10:
-		if Global.player_gold >= Global.all_prices[current_car]["braking"]["price"]:
+		if Global.player_gold >= Global.all_prices[current_car]["braking"]["price"] * (Global.all_prices[current_car]["inflation"]**Global.all_cars[current_car]["braking"]["lvl"]):
 		
 			#currentprice = price*(inflation ** lvl)
 			Global.player_gold = Global.player_gold - Global.all_prices[current_car]["braking"]["price"] * (Global.all_prices[current_car]["inflation"]**Global.all_cars[current_car]["braking"]["lvl"])
@@ -157,6 +160,7 @@ func _on_gearbox_pressed() -> void:
 			_show_money()
 			_show_upgrates()
 			
+			Global.save_user()
 			Global.save_CARS()
 
 
