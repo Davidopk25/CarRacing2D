@@ -18,6 +18,10 @@ func _on_Settings_pressed() -> void:
 	# Добавляем поверх текущей сцены
 	get_tree().current_scene.add_child(settings_instance)
 
+func _on_Profile_pressed():
+	var settings_instance = settings_scene.instantiate()
+	get_tree().current_scene.add_child(settings_instance)
+
 func _on_Exit_pressed() -> void:
 	# Выход из игры
 	get_tree().quit()

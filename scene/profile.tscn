@@ -1,3 +1,807 @@
 [gd_scene format=3 uid="uid://crgk2esogucu"]
 
-[node name="Profile" type="Node2D" unique_id=1617568824]
+[ext_resource type="Texture2D" uid="uid://cpcyhuw40dpbj" path="res://image/BG.png" id="1_4syrj"]
+[ext_resource type="Texture2D" uid="uid://gt5yoxogmemb" path="res://image/profile/background.png" id="1_iw436"]
+[ext_resource type="Texture2D" uid="uid://811xhvc0tehm" path="res://image/Сlose.png" id="2_fe0fs"]
+[ext_resource type="Script" uid="uid://3m1iea07obsq" path="res://scene/ProfileA.gd" id="2_iw436"]
+[ext_resource type="Texture2D" uid="uid://gx051gye3hyc" path="res://image/English.png" id="3_iw436"]
+[ext_resource type="Texture2D" uid="uid://cjuxqyj2yhtjt" path="res://image/Russian.png" id="4_ypiid"]
+[ext_resource type="Texture2D" uid="uid://dkkgnw75s8sbu" path="res://image/BG_Button.png" id="5_rg0tn"]
+[ext_resource type="Script" uid="uid://dysya8nkdxdp5" path="res://scene/play_time_label.gd" id="6_s0s3o"]
+[ext_resource type="Texture2D" uid="uid://ddvjqtu0m6sr2" path="res://image/profile/John.jpeg" id="7_rg0tn"]
+[ext_resource type="Script" uid="uid://pnlndivk2bs7" path="res://scene/texture_button_profile.gd" id="8_4w0hl"]
+[ext_resource type="Script" uid="uid://ccau6g3nxci3m" path="res://scene/name_profile.gd" id="9_4w0hl"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_4w0hl"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_s0s3o"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_0cprc"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_ov5ga"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_vv5gv"]
+
+[sub_resource type="ImageTexture" id="ImageTexture_e36ss"]
+
+[sub_resource type="ImageTexture" id="ImageTexture_u2e21"]
+
+[sub_resource type="ImageTexture" id="ImageTexture_ybfkq"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_amkp2"]
+content_margin_top = 25.0
+content_margin_right = 200.0
+bg_color = Color(0.09019608, 0.14901961, 0.2784314, 1)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_dwvo6"]
+bg_color = Color(0.39607844, 0.62352943, 0.81960785, 1)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ieapr"]
+bg_color = Color(0.09019608, 0.14901961, 0.2784314, 1)
+corner_radius_top_left = 20
+corner_radius_top_right = 20
+corner_radius_bottom_right = 20
+corner_radius_bottom_left = 20
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_3ywaq"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_b3o00"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_8vmkd"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_mu7vu"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_ywlts"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_y14l5"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_qe2yn"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_7300v"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_wue7y"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_eagr0"]
+
+[node name="Profile" type="Control" unique_id=115617845]
+layout_mode = 3
+anchors_preset = 0
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=85741449]
+layout_mode = 0
+offset_left = -2414.0
+offset_top = -556.0
+offset_right = 1586.0
+offset_bottom = 644.0
+scale = Vector2(1.5, 1.5)
+color = Color(0, 0, 0, 0.3529412)
+
+[node name="BG_Img" type="TextureRect" parent="." unique_id=989247043]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -531.5
+offset_top = -496.0
+offset_right = 668.5
+offset_bottom = 496.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("1_4syrj")
+
+[node name="Career" type="Label" parent="BG_Img" unique_id=844548963]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -189.5
+offset_top = -85.5
+offset_right = -84.5
+offset_bottom = -62.5
+grow_horizontal = 2
+grow_vertical = 2
+text = "career.profile"
+
+[node name="Career_Panel" type="Panel" parent="BG_Img" unique_id=1267368415]
+visible = false
+layout_mode = 0
+offset_left = 531.5
+offset_top = 496.0
+offset_right = 571.5
+offset_bottom = 536.0
+
+[node name="Close" type="Button" parent="BG_Img" unique_id=592435926]
+visible = false
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.725
+anchor_top = 0.23700002
+anchor_right = 0.771
+anchor_bottom = 0.28800002
+offset_left = -0.2000122
+offset_top = -0.104019165
+offset_right = 0.14123535
+offset_bottom = 0.41503906
+grow_horizontal = 0
+theme_override_styles/normal = SubResource("StyleBoxEmpty_4w0hl")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_s0s3o")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_0cprc")
+theme_override_styles/disabled = SubResource("StyleBoxEmpty_ov5ga")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_vv5gv")
+script = ExtResource("2_iw436")
+
+[node name="Close_Img" type="TextureRect" parent="BG_Img/Close" unique_id=196889483]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -39.666626
+offset_top = -40.555527
+offset_right = 984.3334
+offset_bottom = 983.44446
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(0.08, 0.08)
+mouse_filter = 2
+texture = ExtResource("2_fe0fs")
+
+[node name="Profile" type="Label" parent="BG_Img" unique_id=435585954]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -159.0
+offset_top = -274.0
+offset_right = 151.0
+offset_bottom = -211.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/font_size = 45
+text = "title.profile"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Audio" type="Label" parent="BG_Img" unique_id=688356240]
+visible = false
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -106.0
+offset_top = -194.0
+offset_right = 98.0
+offset_bottom = -152.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/font_size = 30
+text = "audio.settings"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Sound_Volume" type="Label" parent="BG_Img" unique_id=319068800]
+visible = false
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -326.0
+offset_top = -144.0
+offset_right = -53.0
+offset_bottom = -108.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/font_size = 20
+text = "sound.volume.settings"
+
+[node name="HSlider" type="HSlider" parent="BG_Img" unique_id=630693804]
+unique_name_in_owner = true
+visible = false
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -21.0
+offset_top = -168.0
+offset_right = 232.0
+offset_bottom = -82.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_icons/grabber = SubResource("ImageTexture_e36ss")
+theme_override_icons/grabber_highlight = SubResource("ImageTexture_u2e21")
+theme_override_icons/grabber_disabled = SubResource("ImageTexture_ybfkq")
+theme_override_styles/slider = SubResource("StyleBoxFlat_amkp2")
+theme_override_styles/grabber_area = SubResource("StyleBoxFlat_dwvo6")
+theme_override_styles/grabber_area_highlight = SubResource("StyleBoxFlat_dwvo6")
+
+[node name="Language" type="Label" parent="BG_Img" unique_id=536340738]
+visible = false
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -131.0
+offset_top = -84.0
+offset_right = 123.0
+offset_bottom = -42.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/font_size = 30
+text = "language.settings"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Change Language" type="Label" parent="BG_Img" unique_id=1980787067]
+visible = false
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -326.0
+offset_top = -27.5
+offset_right = -53.0
+offset_bottom = 8.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/font_size = 20
+text = "change.language.settings"
+
+[node name="EN_Panel" type="Panel" parent="BG_Img" unique_id=946727515]
+unique_name_in_owner = true
+visible = false
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -76.0
+offset_top = -34.0
+offset_right = 97.0
+offset_bottom = 8.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_ieapr")
+
+[node name="English" type="Label" parent="BG_Img/EN_Panel" unique_id=1452780089]
+layout_mode = 0
+offset_left = -30.0
+offset_top = 3.0
+offset_right = 243.0
+offset_bottom = 39.0
+theme_override_font_sizes/font_size = 17
+text = "english.settings"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="TextureRect" type="TextureRect" parent="BG_Img/EN_Panel" unique_id=1479151649]
+layout_mode = 0
+offset_left = 5.0
+offset_top = 7.0
+offset_right = 499.0
+offset_bottom = 285.0
+scale = Vector2(0.1, 0.1)
+texture = ExtResource("3_iw436")
+
+[node name="English2" type="Button" parent="BG_Img/EN_Panel" unique_id=331977950]
+layout_mode = 0
+offset_right = 173.0
+offset_bottom = 42.0
+theme_override_styles/normal = SubResource("StyleBoxEmpty_3ywaq")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_b3o00")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_8vmkd")
+theme_override_styles/disabled = SubResource("StyleBoxEmpty_mu7vu")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_ywlts")
+
+[node name="RU_Panel" type="Panel" parent="BG_Img" unique_id=552360407]
+unique_name_in_owner = true
+visible = false
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = 109.0
+offset_top = -34.0
+offset_right = 282.0
+offset_bottom = 8.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_ieapr")
+
+[node name="Russian" type="Label" parent="BG_Img/RU_Panel" unique_id=946072582]
+layout_mode = 0
+offset_left = -30.0
+offset_top = 3.0
+offset_right = 243.0
+offset_bottom = 39.0
+theme_override_font_sizes/font_size = 17
+text = "russian.settings"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="TextureRect" type="TextureRect" parent="BG_Img/RU_Panel" unique_id=1517926225]
+layout_mode = 0
+offset_left = 5.0
+offset_top = 7.0
+offset_right = 499.0
+offset_bottom = 285.0
+scale = Vector2(0.1, 0.1)
+texture = ExtResource("4_ypiid")
+
+[node name="Russian2" type="Button" parent="BG_Img/RU_Panel" unique_id=79002717]
+layout_mode = 0
+offset_right = 173.0
+offset_bottom = 42.0
+theme_override_styles/normal = SubResource("StyleBoxEmpty_3ywaq")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_b3o00")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_8vmkd")
+theme_override_styles/disabled = SubResource("StyleBoxEmpty_mu7vu")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_ywlts")
+
+[node name="CheckButton" type="CheckButton" parent="BG_Img" unique_id=1210105959]
+unique_name_in_owner = true
+visible = false
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = 214.0
+offset_top = 72.0
+offset_right = 258.0
+offset_bottom = 96.0
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(1.8, 1.8)
+
+[node name="Show_Fps_Counter" type="Label" parent="BG_Img" unique_id=1567899289]
+visible = false
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -326.0
+offset_top = 76.0
+offset_right = -53.0
+offset_bottom = 112.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/font_size = 20
+text = "show.fps.counter.settings"
+
+[node name="Other_Options" type="Label" parent="BG_Img" unique_id=1099328863]
+visible = false
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -163.0
+offset_top = 26.0
+offset_right = 156.0
+offset_bottom = 68.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/font_size = 30
+text = "other.options.settings"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Achievements" type="Label" parent="BG_Img" unique_id=733088265]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = 50.5
+offset_top = -85.5
+offset_right = 233.5
+offset_bottom = -52.5
+grow_horizontal = 2
+grow_vertical = 2
+text = "achievements.profile"
+
+[node name="Time_Player" type="Label" parent="BG_Img" unique_id=1686577816]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -330.0
+offset_top = -45.5
+offset_right = -184.0
+offset_bottom = -22.5
+grow_horizontal = 2
+grow_vertical = 2
+text = "time_player.profile"
+
+[node name="PlayTimeLabel" type="Label" parent="BG_Img" unique_id=45252553]
+layout_mode = 0
+offset_left = 475.0
+offset_top = 450.5
+offset_right = 614.0
+offset_bottom = 473.5
+script = ExtResource("6_s0s3o")
+
+[node name="Reces_Player" type="Label" parent="BG_Img" unique_id=1375790384]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -330.0
+offset_top = -15.5
+offset_right = -178.0
+offset_bottom = 7.5
+grow_horizontal = 2
+grow_vertical = 2
+text = "reces_player.profile"
+
+[node name="Victories" type="Label" parent="BG_Img" unique_id=195708049]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -330.0
+offset_top = 14.5
+offset_right = -178.0
+offset_bottom = 37.5
+grow_horizontal = 2
+grow_vertical = 2
+text = "victories.profile"
+
+[node name="Win_Rate" type="Label" parent="BG_Img" unique_id=1250684484]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -330.0
+offset_top = 44.5
+offset_right = -178.0
+offset_bottom = 67.5
+grow_horizontal = 2
+grow_vertical = 2
+text = "win_rate.profile"
+
+[node name="Podium_Finiches" type="Label" parent="BG_Img" unique_id=88001898]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -330.0
+offset_top = 74.5
+offset_right = -148.0
+offset_bottom = 97.5
+grow_horizontal = 2
+grow_vertical = 2
+text = "podium_finiches.profile"
+
+[node name="Total_Earnings" type="Label" parent="BG_Img" unique_id=435076365]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -330.0
+offset_top = 104.5
+offset_right = -148.0
+offset_bottom = 127.5
+grow_horizontal = 2
+grow_vertical = 2
+text = "total_earnings.profile"
+
+[node name="Best_Lap_Time" type="Label" parent="BG_Img" unique_id=489841493]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = 0.5
+offset_top = -45.5
+offset_right = 161.5
+offset_bottom = -22.5
+grow_horizontal = 2
+grow_vertical = 2
+text = "best_lap_time.profile"
+
+[node name="Current_Rating" type="Label" parent="BG_Img" unique_id=798516198]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -5.0
+offset_top = -15.5
+offset_right = 161.0
+offset_bottom = 7.5
+grow_horizontal = 2
+grow_vertical = 2
+text = "current_rating.profile"
+
+[node name="Max_Rating" type="Label" parent="BG_Img" unique_id=160277439]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -5.0
+offset_top = 14.5
+offset_right = 161.0
+offset_bottom = 37.5
+grow_horizontal = 2
+grow_vertical = 2
+text = "Max_rating.profile"
+
+[node name="Favorite" type="Label" parent="BG_Img" unique_id=2138190617]
+visible = false
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = 50.5
+offset_top = 64.5
+offset_right = 233.5
+offset_bottom = 97.5
+grow_horizontal = 2
+grow_vertical = 2
+text = "favorites.profile"
+
+[node name="Favorite_Car" type="Label" parent="BG_Img" unique_id=1941874730]
+visible = false
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -5.0
+offset_top = 104.5
+offset_right = 161.0
+offset_bottom = 127.5
+grow_horizontal = 2
+grow_vertical = 2
+text = "favorite_car.profile"
+
+[node name="Save_Img" type="TextureRect" parent="BG_Img" unique_id=2115954067]
+visible = false
+layout_mode = 1
+offset_right = 1589.0
+offset_bottom = 672.0
+scale = Vector2(0.25, 0.25)
+offset_transform_position = Vector2(10, 10)
+texture = ExtResource("5_rg0tn")
+
+[node name="Save" type="Button" parent="BG_Img/Save_Img" unique_id=774330398]
+layout_mode = 0
+offset_left = 300.0
+offset_top = 216.0
+offset_right = 1280.0
+offset_bottom = 464.0
+theme_override_styles/normal = SubResource("StyleBoxEmpty_y14l5")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_qe2yn")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_7300v")
+theme_override_styles/disabled = SubResource("StyleBoxEmpty_wue7y")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_eagr0")
+
+[node name="Save2" type="Label" parent="BG_Img/Save_Img" unique_id=1028385786]
+layout_mode = 0
+offset_left = 300.0
+offset_top = 216.0
+offset_right = 1280.0
+offset_bottom = 468.0
+theme_override_font_sizes/font_size = 125
+text = "edit_profile.profile"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="TextureButton" type="TextureButton" parent="BG_Img" unique_id=64412150]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -150.0
+offset_top = -196.0
+offset_right = 874.0
+offset_bottom = 828.0
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(0.1, 0.1)
+texture_normal = ExtResource("7_rg0tn")
+script = ExtResource("8_4w0hl")
+
+[node name="Name_profile" type="LineEdit" parent="BG_Img" unique_id=1212719822]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_top = -166.0
+offset_right = 200.0
+offset_bottom = -126.0
+grow_horizontal = 2
+grow_vertical = 2
+placeholder_text = "Name.profile"
+alignment = 1
+max_length = 20
+script = ExtResource("9_4w0hl")
+
+[node name="Close2" type="Button" parent="BG_Img" unique_id=2128301339]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.725
+anchor_top = 0.23700002
+anchor_right = 0.771
+anchor_bottom = 0.28800002
+offset_left = -300.0
+offset_top = 464.896
+offset_right = -299.65875
+offset_bottom = 465.41507
+grow_horizontal = 0
+theme_override_styles/normal = SubResource("StyleBoxEmpty_4w0hl")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_s0s3o")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_0cprc")
+theme_override_styles/disabled = SubResource("StyleBoxEmpty_ov5ga")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_vv5gv")
+script = ExtResource("2_iw436")
+
+[node name="Close_Img" type="TextureRect" parent="BG_Img/Close2" unique_id=1159598102]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -39.666626
+offset_top = -40.555527
+offset_right = 984.3334
+offset_bottom = 983.44446
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(0.08, 0.08)
+mouse_filter = 2
+texture = ExtResource("2_fe0fs")
+
+[node name="RacesLabel" type="Label" parent="BG_Img" unique_id=273779554]
+layout_mode = 0
+offset_left = 540.0
+offset_top = 480.0
+offset_right = 580.0
+offset_bottom = 503.0
+script = ExtResource("6_s0s3o")
+
+[node name="WinsLabel" type="Label" parent="BG_Img" unique_id=1350382895]
+layout_mode = 0
+offset_left = 540.0
+offset_top = 510.0
+offset_right = 580.0
+offset_bottom = 533.0
+script = ExtResource("6_s0s3o")
+
+[node name="PodiumLabel" type="Label" parent="BG_Img" unique_id=792532968]
+layout_mode = 0
+offset_left = 540.0
+offset_top = 570.0
+offset_right = 580.0
+offset_bottom = 593.0
+script = ExtResource("6_s0s3o")
+
+[node name="MoneyLabel" type="Label" parent="BG_Img" unique_id=428809531]
+layout_mode = 0
+offset_left = 485.0
+offset_top = 600.0
+offset_right = 525.0
+offset_bottom = 623.0
+script = ExtResource("6_s0s3o")
+
+[node name="VictoriesLabel" type="Label" parent="BG_Img" unique_id=1913965292]
+layout_mode = 0
+offset_left = 535.0
+offset_top = 540.0
+offset_right = 575.0
+offset_bottom = 563.0
+text = "---"
+script = ExtResource("6_s0s3o")
+
+[node name="BestLapTimeLabel" type="Label" parent="BG_Img" unique_id=1488048334]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = 280.0
+offset_top = -45.5
+offset_right = 441.0
+offset_bottom = -22.5
+grow_horizontal = 2
+grow_vertical = 2
+text = "---"
+
+[node name="CurrentRatingLabel2" type="Label" parent="BG_Img" unique_id=848422877]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = 280.0
+offset_top = -15.5
+offset_right = 441.0
+offset_bottom = 7.5
+grow_horizontal = 2
+grow_vertical = 2
+text = "---"
+
+[node name="MaxRatingLabel3" type="Label" parent="BG_Img" unique_id=475368732]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = 280.0
+offset_top = 14.5
+offset_right = 441.0
+offset_bottom = 37.5
+grow_horizontal = 2
+grow_vertical = 2
+text = "---"
+
+[node name="background" type="TextureRect" parent="." unique_id=1177116978]
+visible = false
+layout_mode = 0
+offset_right = 1155.0
+offset_bottom = 626.0
+offset_transform_position = Vector2(50, 150)
+texture = ExtResource("1_iw436")
+stretch_mode = 5
+
+[connection signal="pressed" from="BG_Img/Close" to="BG_Img/Close" method="_on_close_pressed"]
+[connection signal="pressed" from="BG_Img/Close2" to="BG_Img/Close2" method="_on_close_pressed"]

@@ -114,3 +114,6 @@ func _on_select_pressed() -> void:
 	Global.selected_car_index = current_car
 	Global.save_car()
 	_go_back()
+
+func _on_Profile_pressed() -> void:
+	get_tree().change_scene_to_file("res://scene/profile.tscn")
