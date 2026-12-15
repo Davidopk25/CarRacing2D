@@ -14,6 +14,19 @@ const PANEL_COLOR := Color("#171D27")
 func _ready() -> void:
 	Global.load_user()
 	_build_interface()
+<<<<<<< HEAD
+=======
+	Global.finish_race(int(Global.race_result.get("position", 99)))
+	_build_interface()
+
+	# прибавляем награду за гонку к общему счёту
+	var reward: int = Global.race_result.get("total_reward", 0)
+	if reward > 0:
+		Global.total_money += reward
+		Global.save_playtime()   # сразу сохраняем, чтобы не потерять
+
+	_build_interface()
+>>>>>>> origin/Alfa
 
 func _build_interface() -> void:
 	var data: Dictionary = Global.race_result
@@ -181,8 +194,18 @@ func _make_button(caption: String) -> Button:
 
 func _on_menu_pressed() -> void:
 	get_tree().change_scene_to_file("res://scene/os_menu.tscn")
+<<<<<<< HEAD
+=======
+	# Global.add_race()
+	# Global.add_win()
+>>>>>>> origin/Alfa
 
 func _on_retry_pressed() -> void:
 	var track_index: int = clampi(Global.selected_track_index, 0, TRACK_SCENES.size() - 1)
 	Global.race_result.clear()
 	get_tree().change_scene_to_file(TRACK_SCENES[track_index])
+<<<<<<< HEAD
+=======
+	
+	
+>>>>>>> origin/Alfa

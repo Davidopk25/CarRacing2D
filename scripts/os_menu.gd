@@ -207,8 +207,11 @@ func _on_engine_4_mouse_exited() -> void:
 	$Stats/Braking_bar.value = 0
 
 func _on_race_pressed() -> void:
+<<<<<<< HEAD
 	Global.play_SOUND_StartRace()
 	
+=======
+>>>>>>> origin/Alfa
 	if not Global.is_track_unlocked(Global.selected_track_index):
 		return
 	match Global.selected_track_index:
@@ -220,3 +223,15 @@ func _on_race_pressed() -> void:
 			get_tree().change_scene_to_packed(track3_scene)
 		_:
 			print("Unknown track index: ", Global.selected_track_index)
+<<<<<<< HEAD
+=======
+
+var profile_scene = preload("res://scene/profile.tscn")
+var profile: Control = null
+
+func _on_profile_pressed() -> void:
+	if not is_instance_valid(profile):
+		profile = profile_scene.instantiate()
+		add_child(profile)
+		profile.position = Vector2.ZERO
+>>>>>>> origin/Alfa

@@ -9,6 +9,7 @@
 [ext_resource type="Texture2D" uid="uid://dybosjkgqjtv0" path="res://image/Os_Menu_image/Garage_Os_Menu.png" id="7_jv5qs"]
 [ext_resource type="Texture2D" uid="uid://jd1dor0bj3p5" path="res://image/Os_Menu_image/Settings_Os_Menu.png" id="7_w68ru"]
 [ext_resource type="Texture2D" uid="uid://dob8jpoydf3e" path="res://image/Os_Menu_image/Map_Os_Menu.png" id="8_w68ru"]
+[ext_resource type="Script" uid="uid://bqquixst0truu" path="res://scripts/profile.gd" id="8_x2bia"]
 [ext_resource type="Texture2D" uid="uid://4y156c2vv24s" path="res://image/Profile.png" id="9_y26gl"]
 [ext_resource type="Texture2D" uid="uid://bscqcr0jmwpq6" path="res://image/Diamond.png" id="10_wwmx5"]
 [ext_resource type="Texture2D" uid="uid://cx6hf1tcuklsj" path="res://image/Os_Menu_image/Chassis_Os_Menu.png" id="12_n1odv"]
@@ -415,9 +416,9 @@ metadata/_edit_use_anchors_ = true
 
 [node name="Profile" type="Button" parent="." unique_id=897402263]
 offset_left = 500.0
-offset_top = -312.0
+offset_top = -312.00003
 offset_right = 564.0
-offset_bottom = -248.0
+offset_bottom = -248.00003
 theme_override_styles/normal = SubResource("StyleBoxEmpty_gums7")
 theme_override_styles/pressed = SubResource("StyleBoxEmpty_g7lur")
 theme_override_styles/hover = SubResource("StyleBoxEmpty_u5wa8")
@@ -425,14 +426,34 @@ theme_override_styles/disabled = SubResource("StyleBoxEmpty_24ron")
 theme_override_styles/focus = SubResource("StyleBoxEmpty_jv5qs")
 icon_alignment = 1
 expand_icon = true
+script = ExtResource("8_x2bia")
+metadata/_edit_use_anchors_ = true
+
+[node name="Profile_img" type="TextureRect" parent="Profile" unique_id=1151805297]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.467
+anchor_top = 0.504
+anchor_right = 0.467
+anchor_bottom = 0.504
+offset_left = -45.359985
+offset_top = -106.98656
+offset_right = 434.63953
+offset_bottom = 959.6791
+scale = Vector2(0.2, 0.2)
+mouse_filter = 2
+texture = ExtResource("9_y26gl")
+expand_mode = 1
 metadata/_edit_use_anchors_ = true
 
 [node name="Resourses" type="Panel" parent="Profile" unique_id=405989889]
 layout_mode = 0
 offset_left = -120.0
 offset_top = 8.0
-offset_right = 48.0
+offset_right = 10.0
 offset_bottom = 56.0
+offset_transform_enabled = true
+offset_transform_position = Vector2(-30, 0)
 theme_override_styles/panel = SubResource("StyleBoxFlat_y26gl")
 metadata/_edit_use_anchors_ = true
 
@@ -480,23 +501,6 @@ metadata/_edit_use_anchors_ = true
 position = Vector2(124, 12)
 scale = Vector2(0.0234375, 0.0234375)
 texture = ExtResource("10_wwmx5")
-
-[node name="Profile_img" type="TextureRect" parent="Profile/Resourses" unique_id=1151805297]
-layout_mode = 1
-anchors_preset = -1
-anchor_left = 0.467
-anchor_top = 0.504
-anchor_right = 0.467
-anchor_bottom = 0.504
-offset_left = 26.072014
-offset_top = -106.92259
-offset_right = 506.07153
-offset_bottom = 959.74304
-scale = Vector2(0.2, 0.2)
-mouse_filter = 2
-texture = ExtResource("9_y26gl")
-expand_mode = 1
-metadata/_edit_use_anchors_ = true
 
 [node name="Stats" type="Panel" parent="." unique_id=619390259]
 offset_left = 264.0
@@ -1342,14 +1346,18 @@ position = Vector2(80, 87.608)
 scale = Vector2(0.1308594, 0.1308594)
 texture = ExtResource("14_ma00l")
 
+<<<<<<< HEAD
 [node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="." unique_id=1852569584]
 stream = ExtResource("15_x2bia")
 parameters/looping = true
 
+=======
+>>>>>>> origin/Alfa
 [connection signal="pressed" from="Race" to="." method="_on_race_pressed"]
 [connection signal="pressed" from="Garage" to="." method="_on_Garage_pressed"]
 [connection signal="pressed" from="Settings" to="." method="_on_Settings_pressed"]
 [connection signal="pressed" from="Map" to="." method="_on_Map_pressed"]
+[connection signal="pressed" from="Profile" to="." method="_on_profile_pressed"]
 [connection signal="mouse_entered" from="Engine" to="." method="_on_engine_mouse_entered"]
 [connection signal="mouse_exited" from="Engine" to="." method="_on_engine_mouse_exited"]
 [connection signal="pressed" from="Engine" to="." method="_on_engine_pressed"]

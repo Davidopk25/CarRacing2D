@@ -1099,6 +1099,10 @@ vertical_alignment = 1
 metadata/_edit_use_anchors_ = true
 
 [connection signal="pressed" from="Settings" to="." method="_on_Settings_pressed"]
+<<<<<<< HEAD
+=======
+[connection signal="pressed" from="Profile" to="." method="_on_Profile_pressed"]
+>>>>>>> origin/Alfa
 [connection signal="pressed" from="Car1" to="." method="_on_car_1_pressed"]
 [connection signal="pressed" from="Car1" to="." method="_on_Car_pressed"]
 [connection signal="pressed" from="Car2" to="." method="_on_car_2_pressed"]
