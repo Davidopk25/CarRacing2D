@@ -1099,8 +1099,8 @@ vertical_alignment = 1
 metadata/_edit_use_anchors_ = true
 
 [connection signal="pressed" from="Settings" to="." method="_on_Settings_pressed"]
-[connection signal="pressed" from="Car1" to="." method="_on_Car_pressed"]
 [connection signal="pressed" from="Car1" to="." method="_on_car_1_pressed"]
+[connection signal="pressed" from="Car1" to="." method="_on_Car_pressed"]
 [connection signal="pressed" from="Car2" to="." method="_on_car_2_pressed"]
 [connection signal="pressed" from="Car2/Lock" to="." method="_on_lock_pressed"]
 [connection signal="pressed" from="Car3" to="." method="_on_car_3_pressed"]

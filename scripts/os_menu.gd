@@ -4,6 +4,10 @@ var settings_scene = preload("res://scene/settings.tscn")
 var track_scene = preload("res://scene/track.tscn")
 var garage_scene = preload("res://scene/garage.tscn")
 
+var track1_scene = preload("res://scene/Track1.tscn")
+var track2_scene = preload("res://scene/Track2.tscn")
+var track3_scene = preload("res://scene/Track3.tscn")
+
 var current_car: int = 0
 
 
@@ -34,14 +38,20 @@ func _ready() -> void:
 
 # переносы по сценам
 func _on_Settings_pressed() -> void:
+	Global.play_SOUND_Click()
+	
 	var settings_instance = settings_scene.instantiate()
 	get_tree().current_scene.add_child(settings_instance)
 
 func _on_Map_pressed() -> void:
+	Global.play_SOUND_Click()
+	
 	var track_instance = track_scene.instantiate()
 	get_tree().current_scene.add_child(track_instance)
 
 func _on_Garage_pressed() -> void:
+	Global.play_SOUND_Click()
+	
 	var garage_instance = garage_scene.instantiate()
 	get_tree().current_scene.add_child(garage_instance)
 
@@ -91,7 +101,9 @@ func _update_track():
 func _on_engine_pressed() -> void:
 	if Global.all_cars[current_car]["speed"]["lvl"] < 10:
 		if Global.player_gold >= Global.all_prices[current_car]["speed"]["price"] * (Global.all_prices[current_car]["inflation"]**Global.all_cars[current_car]["speed"]["lvl"]):
-		
+			
+			Global.play_SOUND_Upgrate()
+			
 			#currentprice = price*(inflation ** lvl)
 			Global.player_gold = Global.player_gold - Global.all_prices[current_car]["speed"]["price"] * (Global.all_prices[current_car]["inflation"]**Global.all_cars[current_car]["speed"]["lvl"])
 			#lvl = lvl + 1
@@ -110,7 +122,9 @@ func _on_engine_pressed() -> void:
 func _on_chassis_pressed() -> void:
 	if Global.all_cars[current_car]["acceleration"]["lvl"] < 10:
 		if Global.player_gold >= Global.all_prices[current_car]["acceleration"]["price"] * (Global.all_prices[current_car]["inflation"]**Global.all_cars[current_car]["acceleration"]["lvl"]):
-		
+				
+			Global.play_SOUND_Upgrate()
+			
 			#currentprice = price*(inflation ** lvl)
 			Global.player_gold = Global.player_gold - Global.all_prices[current_car]["acceleration"]["price"] * (Global.all_prices[current_car]["inflation"]**Global.all_cars[current_car]["acceleration"]["lvl"])
 			#lvl = lvl + 1
@@ -130,6 +144,8 @@ func _on_brakes_pressed() -> void:
 	if Global.all_cars[current_car]["management"]["lvl"] < 10:
 		if Global.player_gold >= Global.all_prices[current_car]["management"]["price"] * (Global.all_prices[current_car]["inflation"]**Global.all_cars[current_car]["management"]["lvl"]):
 		
+			Global.play_SOUND_Upgrate()
+			
 			#currentprice = price*(inflation ** lvl)
 			Global.player_gold = Global.player_gold - Global.all_prices[current_car]["management"]["price"] * (Global.all_prices[current_car]["inflation"]**Global.all_cars[current_car]["management"]["lvl"])
 			#lvl = lvl + 1
@@ -148,6 +164,8 @@ func _on_brakes_pressed() -> void:
 func _on_gearbox_pressed() -> void:
 	if Global.all_cars[current_car]["braking"]["lvl"] < 10:
 		if Global.player_gold >= Global.all_prices[current_car]["braking"]["price"] * (Global.all_prices[current_car]["inflation"]**Global.all_cars[current_car]["braking"]["lvl"]):
+		
+			Global.play_SOUND_Upgrate()
 		
 			#currentprice = price*(inflation ** lvl)
 			Global.player_gold = Global.player_gold - Global.all_prices[current_car]["braking"]["price"] * (Global.all_prices[current_car]["inflation"]**Global.all_cars[current_car]["braking"]["lvl"])
@@ -187,3 +205,18 @@ func _on_engine_4_mouse_entered() -> void:
 	$Stats/Braking_bar.value = Global.all_cars[current_car]["braking"]["stats"] + Global.all_prices[current_car]["braking"]["upgrate"]
 func _on_engine_4_mouse_exited() -> void:
 	$Stats/Braking_bar.value = 0
+
+func _on_race_pressed() -> void:
+	Global.play_SOUND_StartRace()
+	
+	if not Global.is_track_unlocked(Global.selected_track_index):
+		return
+	match Global.selected_track_index:
+		0:
+			get_tree().change_scene_to_packed(track1_scene)
+		1:
+			get_tree().change_scene_to_packed(track2_scene)
+		2:
+			get_tree().change_scene_to_packed(track3_scene)
+		_:
+			print("Unknown track index: ", Global.selected_track_index)

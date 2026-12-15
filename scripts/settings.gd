@@ -39,29 +39,39 @@ func _on_h_slider_value_changed(value: float) -> void:
  
 # Кнопки смены языка (временный выбор)
 func _on_russian_pressed() -> void:
+	Global.play_SOUND_Click()
+	
 	temp_language = "ru"
 	TranslationServer.set_locale(temp_language)
 	update_language_panels(temp_language)
 
 func _on_english_pressed() -> void:
+	Global.play_SOUND_Click()
+	
 	temp_language = "en"
 	TranslationServer.set_locale(temp_language)
 	update_language_panels(temp_language)
 
 # Чекбокс FPS (временный выбор)
 func _on_check_button_toggled(toggled_on: bool) -> void:
+	Global.play_SOUND_Click()
+	
 	temp_fps = toggled_on
 	Global.fps_enabled = temp_fps
  
 # Кнопка сохранения (Save_Img / или кнопка поверх нее)
 # Привяжите сигнал нажатия (например, gui_input или Button) к этой функции:
 func _on_save_pressed() -> void:
+	Global.play_SOUND_Click()
+	
 	Global.save_settings(temp_volume, temp_language, temp_fps)
 	print("Настройки успешно сохранены!")
 	queue_free()
  
 # Кнопка закрытия без сохранения (крестик)
 func _on_close_pressed() -> void:
+	Global.play_SOUND_Click()
+	
 	# Ничего не сохраняем, просто закрываем сцену
 	Global.fps_enabled = original_fps
 	var bus_idx = AudioServer.get_bus_index("Master")

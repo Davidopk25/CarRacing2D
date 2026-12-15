@@ -29,23 +29,33 @@ func _ready():
 	update_carousel()
  
 func _on_left_pressed():
+	Global.play_SOUND_Click()
+	
 	if current_index > 0:
 		current_index -= 1
 		update_carousel()
  
 func _on_right_pressed():
+	Global.play_SOUND_Click()
+	
 	if current_index < cards.size() - 1:
 		current_index += 1
 		update_carousel()
 
 # Сохраняем выбор в глобальный скрипт только при нажатии на кнопку "Сохранить"
 func _on_save_pressed():
+	Global.play_SOUND_Click()
+	
+	if not Global.is_track_unlocked(current_index):
+		return
 	Global.selected_track_index = current_index
 	Global.save_track()
 	queue_free() # Закрываем сцену выбора
  
 # При нажатии на крестик просто закрываем сцену без сохранения
 func _on_close_pressed():
+	Global.play_SOUND_Click()
+	
 	queue_free()
  
 func update_carousel():
@@ -58,7 +68,10 @@ func update_carousel():
 		
 		# Управляем локализованным текстом статуса
 		if status_label:
-			if i == Global.selected_track_index:
+			if not Global.is_track_unlocked(i):
+				status_label.text = "%d Уровень" % (10 if i == 1 else 25)
+				status_label.add_theme_color_override("font_color", Color("#cc5555"))
+			elif i == Global.selected_track_index:
 				# Ключ локализации для выбранной карты (например, из вашего CSV: "select.track" -> "ВЫБРАНО")
 				status_label.text = tr("select.track")
 				status_label.add_theme_color_override("font_color", Color("#2288ff"))
@@ -98,3 +111,5 @@ func update_carousel():
 		btn_left.visible = (current_index > 0)
 	if btn_right:
 		btn_right.visible = (current_index < cards.size() - 1)
+	if btn_save:
+		btn_save.disabled = not Global.is_track_unlocked(current_index)

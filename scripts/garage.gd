@@ -30,6 +30,8 @@ func _go_back() -> void:
 
 
 func _on_car_1_pressed() -> void:
+	Global.play_SOUND_Click()
+	
 	current_car = 0
 	Carimg.texture = load("res://image/Garage/cars/Silvia/2.png")
 	
@@ -37,6 +39,8 @@ func _on_car_1_pressed() -> void:
 
 
 func _on_car_2_pressed() -> void:
+	Global.play_SOUND_Click()
+	
 	current_car = 1
 	Carimg.texture = load("res://image/Garage/cars/Porsche/2.png")
 	
@@ -44,6 +48,8 @@ func _on_car_2_pressed() -> void:
 
 
 func _on_car_3_pressed() -> void:
+	Global.play_SOUND_Click()
+	
 	current_car = 2
 	Carimg.texture = load("res://image/Garage/cars/Ferrari/2.png")
 	
@@ -85,6 +91,8 @@ func _show_money():
 func _on_lock_pressed() -> void:
 	if Global.player_gold >= 25000:
 		
+		Global.play_SOUND_Upgrate()
+		
 		Global.player_gold = Global.player_gold - 25000
 		Global.all_cars[1]["islocked"] = false
 		
@@ -98,6 +106,8 @@ func _on_lock_pressed() -> void:
 func _on_lock2_pressed() -> void:
 	if Global.player_gold >= 75000:
 		
+		Global.play_SOUND_Upgrate()
+		
 		Global.player_gold = Global.player_gold - 75000
 		Global.all_cars[2]["islocked"] = false
 		
@@ -110,6 +120,8 @@ func _on_lock2_pressed() -> void:
 
 
 func _on_select_pressed() -> void:
+	Global.play_SOUND_Click()
+	
 	#сохранить в .save
 	Global.selected_car_index = current_car
 	Global.save_car()

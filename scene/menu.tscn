@@ -8,6 +8,7 @@
 [ext_resource type="Texture2D" uid="uid://h8kkl2ky1plc" path="res://image/Menu_image/Exit_Menu.png" id="5_nuiae"]
 [ext_resource type="Texture2D" uid="uid://mpbfvrbjj2gl" path="res://image/Menu_image/Logo_Menu.png" id="6_vi6sp"]
 [ext_resource type="Texture2D" uid="uid://tm3ojnyo4lkn" path="res://image/Menu_image/Car_Menu.png" id="8_nuiae"]
+[ext_resource type="AudioStream" uid="uid://boipmrid3qur0" path="res://sounds/MusicStartScene.mp3" id="9_nuiae"]
 
 [sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_jtp7a"]
 
@@ -234,6 +235,11 @@ theme_override_font_sizes/font_size = 37
 text = "exit.menu"
 horizontal_alignment = 1
 vertical_alignment = 1
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="." unique_id=1016379272]
+stream = ExtResource("9_nuiae")
+autoplay = true
+parameters/looping = true
 
 [connection signal="pressed" from="Play" to="." method="_on_Play_pressed"]
 [connection signal="pressed" from="Start_Over" to="." method="_on_Start_Over_pressed"]

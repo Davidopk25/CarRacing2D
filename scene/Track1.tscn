@@ -3,6 +3,7 @@
 [ext_resource type="Script" uid="uid://cr0sjubcq0qjl" path="res://scripts/Track1.gd" id="1_r4l4m"]
 [ext_resource type="Texture2D" uid="uid://qecicbtn3glr" path="res://image/Track_image/Track1.jpg" id="2_1hh8v"]
 [ext_resource type="Texture2D" uid="uid://cw5ds7da7dpqf" path="res://image/Garage/Back_Garage.png" id="2_r4l4m"]
+[ext_resource type="AudioStream" uid="uid://by8s7bslj778x" path="res://sounds/MusicRacing.mp3" id="5_182aw"]
 [ext_resource type="Texture2D" uid="uid://cpvetmc4kn0th" path="res://image/Garage/cars/Silvia/1.png" id="5_iw2j3"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_6pmnr"]
@@ -309,3 +310,8 @@ position = Vector2(1, -4)
 rotation = -3.1415925
 scale = Vector2(1, 0.985)
 curve = SubResource("Curve2D_1hh8v")
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="." unique_id=1140593132]
+stream = ExtResource("5_182aw")
+autoplay = true
+parameters/looping = true

@@ -206,6 +206,8 @@ theme_override_icons/grabber_disabled = SubResource("ImageTexture_keur6")
 theme_override_styles/slider = SubResource("StyleBoxFlat_1arkd")
 theme_override_styles/grabber_area = SubResource("StyleBoxFlat_ftovt")
 theme_override_styles/grabber_area_highlight = SubResource("StyleBoxFlat_ftovt")
+min_value = -50.0
+max_value = 10.0
 
 [node name="Language" type="Label" parent="BG_Img" unique_id=2119461342]
 layout_mode = 1
