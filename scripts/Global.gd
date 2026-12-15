@@ -32,15 +32,10 @@ var selected_car_index: int = 0
 var all_cars = []
 var all_prices = []
 var race_result: Dictionary = {}
-<<<<<<< HEAD
-
-=======
->>>>>>> origin/Alfa
 
 func _ready() -> void:
 	load_settings()
 	load_CARS()
-<<<<<<< HEAD
 	
 	#проигрыватель
 	add_child(_player)
@@ -58,13 +53,12 @@ func play_SOUND_Upgrate() -> void:
 	
 func play_SOUND_StartRace() -> void:
 	_play(SOUND_StartRace)
-=======
+	
 	_load_playtime()
 	var f = FileAccess.open(SAVE_PATH, FileAccess.WRITE)
 	f.store_string("[profile]\n\nplay_time_sec=42.0\n")
 	f.close()
 	print("файл записан: ", FileAccess.file_exists(SAVE_PATH))
->>>>>>> origin/Alfa
 
 # Загрузка настроек из файла
 func load_settings() -> void:

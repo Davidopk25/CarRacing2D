@@ -3,10 +3,6 @@ extends Control
 signal confirmed
 signal cancelled
 
-<<<<<<< HEAD
-
-=======
->>>>>>> origin/Alfa
 func _ready() -> void:
 	process_mode = Node.PROCESS_MODE_ALWAYS
 
@@ -26,20 +22,14 @@ func _ready() -> void:
 
 
 func _on_yes_pressed() -> void:
-<<<<<<< HEAD
 	Global.play_SOUND_Click()
 	
-=======
->>>>>>> origin/Alfa
 	confirmed.emit()
 	get_parent().queue_free()
 
 
 func _on_no_pressed() -> void:
-<<<<<<< HEAD
 	Global.play_SOUND_Click()
 	
-=======
->>>>>>> origin/Alfa
 	cancelled.emit()
 	get_parent().queue_free()

@@ -1346,13 +1346,10 @@ position = Vector2(80, 87.608)
 scale = Vector2(0.1308594, 0.1308594)
 texture = ExtResource("14_ma00l")
 
-<<<<<<< HEAD
 [node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="." unique_id=1852569584]
 stream = ExtResource("15_x2bia")
 parameters/looping = true
 
-=======
->>>>>>> origin/Alfa
 [connection signal="pressed" from="Race" to="." method="_on_race_pressed"]
 [connection signal="pressed" from="Garage" to="." method="_on_Garage_pressed"]
 [connection signal="pressed" from="Settings" to="." method="_on_Settings_pressed"]

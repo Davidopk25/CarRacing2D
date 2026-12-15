@@ -44,11 +44,8 @@ func _on_right_pressed():
 
 # Сохраняем выбор в глобальный скрипт только при нажатии на кнопку "Сохранить"
 func _on_save_pressed():
-<<<<<<< HEAD
 	Global.play_SOUND_Click()
 	
-=======
->>>>>>> origin/Alfa
 	if not Global.is_track_unlocked(current_index):
 		return
 	Global.selected_track_index = current_index

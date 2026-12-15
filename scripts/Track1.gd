@@ -1105,11 +1105,8 @@ func _format_race_time(seconds: float) -> String:
 
 
 func _on_back_button_pressed() -> void:
-<<<<<<< HEAD
 	Global.play_SOUND_Click()
 	
-=======
->>>>>>> origin/Alfa
 	if get_node_or_null("ExitConfirmationLayer") != null:
 		return
 
