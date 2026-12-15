@@ -124,7 +124,7 @@ func _on_chassis_pressed() -> void:
 		if Global.player_gold >= Global.all_prices[current_car]["acceleration"]["price"] * (Global.all_prices[current_car]["inflation"]**Global.all_cars[current_car]["acceleration"]["lvl"]):
 				
 			Global.play_SOUND_Upgrate()
-			
+		
 			#currentprice = price*(inflation ** lvl)
 			Global.player_gold = Global.player_gold - Global.all_prices[current_car]["acceleration"]["price"] * (Global.all_prices[current_car]["inflation"]**Global.all_cars[current_car]["acceleration"]["lvl"])
 			#lvl = lvl + 1
@@ -166,7 +166,7 @@ func _on_gearbox_pressed() -> void:
 		if Global.player_gold >= Global.all_prices[current_car]["braking"]["price"] * (Global.all_prices[current_car]["inflation"]**Global.all_cars[current_car]["braking"]["lvl"]):
 		
 			Global.play_SOUND_Upgrate()
-		
+
 			#currentprice = price*(inflation ** lvl)
 			Global.player_gold = Global.player_gold - Global.all_prices[current_car]["braking"]["price"] * (Global.all_prices[current_car]["inflation"]**Global.all_cars[current_car]["braking"]["lvl"])
 			#lvl = lvl + 1

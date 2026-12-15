@@ -64,12 +64,11 @@ func update_carousel():
 		
 		# Автоматически находим метки внутри каждой карты
 		var status_label = card.get_node_or_null("Panel/StatusLabel")
-		var name_label = card.get_node_or_null("Panel/NameLabel")
 		
 		# Управляем локализованным текстом статуса
 		if status_label:
 			if not Global.is_track_unlocked(i):
-				status_label.text = "%d Уровень" % (10 if i == 1 else 25)
+				status_label.text = "%s %d" % [tr("level.track"), (10 if i == 1 else 25)]
 				status_label.add_theme_color_override("font_color", Color("#cc5555"))
 			elif i == Global.selected_track_index:
 				# Ключ локализации для выбранной карты (например, из вашего CSV: "select.track" -> "ВЫБРАНО")

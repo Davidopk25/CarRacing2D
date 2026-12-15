@@ -323,6 +323,7 @@ offset_left = -120.0
 offset_top = 8.0
 offset_right = 48.0
 offset_bottom = 56.0
+mouse_filter = 2
 theme_override_styles/panel = SubResource("StyleBoxFlat_y26gl")
 metadata/_edit_use_anchors_ = true
 
@@ -1100,8 +1101,8 @@ metadata/_edit_use_anchors_ = true
 
 [connection signal="pressed" from="Settings" to="." method="_on_Settings_pressed"]
 [connection signal="pressed" from="Profile" to="." method="_on_Profile_pressed"]
-[connection signal="pressed" from="Car1" to="." method="_on_car_1_pressed"]
 [connection signal="pressed" from="Car1" to="." method="_on_Car_pressed"]
+[connection signal="pressed" from="Car1" to="." method="_on_car_1_pressed"]
 [connection signal="pressed" from="Car2" to="." method="_on_car_2_pressed"]
 [connection signal="pressed" from="Car2/Lock" to="." method="_on_lock_pressed"]
 [connection signal="pressed" from="Car3" to="." method="_on_car_3_pressed"]

@@ -33,6 +33,7 @@ var all_cars = []
 var all_prices = []
 var race_result: Dictionary = {}
 
+
 func _ready() -> void:
 	load_settings()
 	load_CARS()

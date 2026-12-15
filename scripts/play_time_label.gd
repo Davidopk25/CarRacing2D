@@ -10,8 +10,8 @@ func _update_stats():
 		return
 
 	var t = float(config.get_value("profile", "play_time_sec", 0.0))
-	var hours = int(t) / 3600
-	var minutes = (int(t) % 3600) / 60
+	var hours = int(t / 3600)
+	var minutes = int((int(t) % 3600) / 60.0)
 
 	var races = config.get_value("profile", "races_count", 0)
 	

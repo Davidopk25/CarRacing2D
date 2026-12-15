@@ -156,15 +156,13 @@ func _ready() -> void:
 		distance_bar.max_value = 100.0
 		distance_bar.value = 0.0
 	if lap_label != null:
-		lap_label.text = "LAP 1 / %d" % total_laps
+		lap_label.text = "%s 1 / %d" % [tr("lap.track"), total_laps]
 	if time_label != null:
 		time_label.text = "00:00.00"
 	if current_speed_label != null:
-		current_speed_label.text = "SPEED: 0"
+		current_speed_label.text = "%s 0" % tr("speed.track")
 	if top_speed_label != null:
-		top_speed_label.text = "TOP SPEED: 0"
-	if pos_label != null:
-		pos_label.text = "POS: 1 / 1"
+		top_speed_label.text = "%s 0" % tr("topspeed.track")
 
 	if back_button and not back_button.pressed.is_connected(_on_back_button_pressed):
 		back_button.pressed.connect(_on_back_button_pressed)
@@ -973,7 +971,7 @@ func _handle_lap_crossing(r: RacerData) -> void:
 	if r.lap < total_laps:
 		r.lap += 1
 		if r.is_player and lap_label != null:
-			lap_label.text = "LAP %d / %d" % [r.lap, total_laps]
+			lap_label.text = "%s %d / %d" % [tr("lap.track"), r.lap, total_laps]
 	else:
 		r.finished = true
 		r.total_progress_ratio = r.start_ratio + float(total_laps)
@@ -981,7 +979,7 @@ func _handle_lap_crossing(r: RacerData) -> void:
 		r.finish_order = finish_counter
 		if r.is_player:
 			if lap_label != null:
-				lap_label.text = "FINISH!"
+				lap_label.text = tr("finish.track")
 			if distance_bar != null:
 				distance_bar.value = 100.0
 			_award_player_for_position(r.finish_order)
@@ -990,7 +988,11 @@ func _award_player_for_position(pos: int) -> void:
 	# Базовые выплаты и бонус за победу растут вместе со сложностью трассы.
 	var base_rewards: Array[int] = [1500, 3500, 8000]
 	var first_place_bonuses: Array[int] = [1000, 2500, 7000]
-	var track_names: Array[String] = ["Diam", "Russian Plain", "Mt. Fuji"]
+	var track_names: Array[String] = [
+	tr("diam.track"),
+	tr("the_russian.plain.track"),
+	tr("mt.fuji.track")
+	]
 	var base_xp_by_track: Array[int] = [100, 200, 300]
 	var track_index: int = clampi(Global.selected_track_index, 0, 2)
 
@@ -1073,19 +1075,18 @@ func _try_open_results() -> void:
 		Global.race_result["opponents"] = opponents
 		get_tree().change_scene_to_file("res://scene/result.tscn")
 
-
 func _update_hud(player: RacerData) -> void:
 	if player == null:
 		return
 	var shown_speed: float = player.current_speed * speed_display_scale
 	top_speed_reached = maxf(top_speed_reached, shown_speed)
-
+ 
 	if current_speed_label != null:
-		current_speed_label.text = "SPEED: %d" % roundi(shown_speed)
+		current_speed_label.text = "%s %d" % [tr("speed.track"), roundi(shown_speed)]
 	if top_speed_label != null:
-		top_speed_label.text = "TOP SPEED: %d" % roundi(top_speed_reached)
+		top_speed_label.text = "%s %d" % [tr("topspeed.track"), roundi(top_speed_reached)]
 	if pos_label != null:
-		pos_label.text = "POS: %d / %d" % [player.race_rank, racers.size()]
+		pos_label.text = "%s %d / %d" % [tr("pos.track"), player.race_rank, racers.size()]
 	if not player.finished and distance_bar != null:
 		var rel_progress: float = maxf(0.0, player.total_progress_ratio - player.start_ratio)
 		var total_race_ratio: float = clampf(rel_progress / float(total_laps), 0.0, 1.0)

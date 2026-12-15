@@ -3,14 +3,14 @@
 [ext_resource type="Texture2D" uid="uid://cpcyhuw40dpbj" path="res://image/BG.png" id="1_4syrj"]
 [ext_resource type="Texture2D" uid="uid://gt5yoxogmemb" path="res://image/profile/background.png" id="1_iw436"]
 [ext_resource type="Texture2D" uid="uid://811xhvc0tehm" path="res://image/Сlose.png" id="2_fe0fs"]
-[ext_resource type="Script" uid="uid://3m1iea07obsq" path="res://scene/ProfileA.gd" id="2_iw436"]
+[ext_resource type="Script" uid="uid://3m1iea07obsq" path="res://scripts/ProfileA.gd" id="2_iw436"]
 [ext_resource type="Texture2D" uid="uid://gx051gye3hyc" path="res://image/English.png" id="3_iw436"]
 [ext_resource type="Texture2D" uid="uid://cjuxqyj2yhtjt" path="res://image/Russian.png" id="4_ypiid"]
 [ext_resource type="Texture2D" uid="uid://dkkgnw75s8sbu" path="res://image/BG_Button.png" id="5_rg0tn"]
-[ext_resource type="Script" uid="uid://dysya8nkdxdp5" path="res://scene/play_time_label.gd" id="6_s0s3o"]
+[ext_resource type="Script" uid="uid://dysya8nkdxdp5" path="res://scripts/play_time_label.gd" id="6_s0s3o"]
 [ext_resource type="Texture2D" uid="uid://ddvjqtu0m6sr2" path="res://image/profile/John.jpeg" id="7_rg0tn"]
-[ext_resource type="Script" uid="uid://pnlndivk2bs7" path="res://scene/texture_button_profile.gd" id="8_4w0hl"]
-[ext_resource type="Script" uid="uid://ccau6g3nxci3m" path="res://scene/name_profile.gd" id="9_4w0hl"]
+[ext_resource type="Script" uid="uid://pnlndivk2bs7" path="res://scripts/texture_button_profile.gd" id="8_4w0hl"]
+[ext_resource type="Script" uid="uid://ccau6g3nxci3m" path="res://scripts/name_profile.gd" id="9_4w0hl"]
 
 [sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_4w0hl"]
 
