@@ -9,6 +9,7 @@ const PRICES_PATH = "user://prices.save"
 const CARS_PATH = "user://cars.save"
 
 
+
 # Настройки по умолчанию
 var volume_db: float = 0.0 # В децибелах
 var language: String = "en"
@@ -30,6 +31,11 @@ var race_result: Dictionary = {}
 func _ready() -> void:
 	load_settings()
 	load_CARS()
+	_load_playtime()
+	var f = FileAccess.open(SAVE_PATH, FileAccess.WRITE)
+	f.store_string("[profile]\n\nplay_time_sec=42.0\n")
+	f.close()
+	print("файл записан: ", FileAccess.file_exists(SAVE_PATH))
 
 # Загрузка настроек из файла
 func load_settings() -> void:
@@ -299,3 +305,83 @@ func reset_for_newgame():
 	DirAccess.remove_absolute(SELECTED_CAR_PATH)
 	DirAccess.remove_absolute(PRICES_PATH)
 	DirAccess.remove_absolute(CARS_PATH)
+	
+	
+	
+# Подсчёт времени игры
+var play_time_sec: float = 0.0
+var _since_save := 0.0
+var wins_count: int = 0
+var races_count: int = 0
+var podium_count: int = 0
+var best_lap_sec: float = 0.0  # 0 = рекорда ещё нет
+var total_money: int = 0 # Общий заработок 
+
+func _process(delta):
+	play_time_sec += delta
+	_since_save += delta
+	if _since_save >= 60.0:
+		_since_save = 0.0
+		save_playtime()
+
+func _notification(what):
+	if what == NOTIFICATION_WM_CLOSE_REQUEST:
+		save_playtime()
+
+func add_race():
+	races_count += 1
+	save_playtime()  # сразу сохраняем, чтобы не потерять при вылете
+
+# Вызывать ТОЛЬКО при победе
+func add_win():
+	wins_count += 1
+	save_playtime()
+	print("Победа! Всего побед: ", wins_count)
+
+func save_playtime():
+	var config = ConfigFile.new()
+	config.load(SAVE_PATH)  # не затираем имя и аватар
+	config.set_value("profile", "play_time_sec", play_time_sec)
+	config.set_value("profile", "podium_count", podium_count)
+	config.set_value("profile", "races_count", races_count)
+	config.set_value("profile", "total_money", total_money) # сохранение заработка за всё время 
+	config.set_value("profile", "wins_count", wins_count)  # <-- сохраняем победы
+	config.set_value("profile", "best_lap_sec", best_lap_sec) # Лучшее время круга
+	config.save(SAVE_PATH)
+	
+
+func _load_playtime():
+	var config = ConfigFile.new()
+	if config.load(SAVE_PATH) == OK:
+		play_time_sec = config.get_value("profile", "play_time_sec", 0.0)
+		races_count = config.get_value("profile", "races_count", 0)
+		podium_count = config.get_value("profile", "podium_count", 0)
+		wins_count = config.get_value("profile", "wins_count", 0)  # <-- загружаем победы
+		best_lap_sec = float(config.get_value("profile", "best_lap_sec", 0.0)) # лучшее время круга
+		total_money = config.get_value("profile", "total_money", 0) # Заработок за всё время 
+		
+
+# Вызывать в конце гонки, place — занятое место (1, 2, 3, 4...)
+func finish_race(place: int):
+	races_count += 1
+	if place >= 1 and place <= 3:
+		podium_count += 1
+	if place == 1:
+		wins_count += 1
+	save_playtime()
+	if place == 1:
+		print("Победа! Побед всего: ", wins_count)
+	elif place <= 3:
+		print("Подиум! Место: ", place)
+	print("Гонка завершена. Всего гонок: ", races_count)
+	
+# lap_sec — время нового круга в секундах
+func submit_lap(lap_sec: float) -> bool:
+	if lap_sec <= 0.0:
+		return false
+	if best_lap_sec <= 0.0 or lap_sec < best_lap_sec:
+		best_lap_sec = lap_sec
+		save_playtime()
+		print("Новый рекорд круга! ", best_lap_sec, " сек")
+		return true
+	return false

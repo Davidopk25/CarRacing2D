@@ -204,3 +204,12 @@ func _on_race_pressed() -> void:
 			get_tree().change_scene_to_packed(track3_scene)
 		_:
 			print("Unknown track index: ", Global.selected_track_index)
+
+var profile_scene = preload("res://scene/profile.tscn")
+var profile: Control = null
+
+func _on_profile_pressed() -> void:
+	if not is_instance_valid(profile):
+		profile = profile_scene.instantiate()
+		add_child(profile)
+		profile.position = Vector2.ZERO
