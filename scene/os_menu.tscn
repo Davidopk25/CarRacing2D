@@ -9,7 +9,7 @@
 [ext_resource type="Texture2D" uid="uid://dybosjkgqjtv0" path="res://image/Os_Menu_image/Garage_Os_Menu.png" id="7_jv5qs"]
 [ext_resource type="Texture2D" uid="uid://jd1dor0bj3p5" path="res://image/Os_Menu_image/Settings_Os_Menu.png" id="7_w68ru"]
 [ext_resource type="Texture2D" uid="uid://dob8jpoydf3e" path="res://image/Os_Menu_image/Map_Os_Menu.png" id="8_w68ru"]
-[ext_resource type="Script" uid="uid://bqquixst0truu" path="res://scripts/profile.gd" id="8_x2bia"]
+[ext_resource type="Script" uid="uid://bsmk0cqw1jf3x" path="res://scripts/profile.gd" id="8_x2bia"]
 [ext_resource type="Texture2D" uid="uid://4y156c2vv24s" path="res://image/Profile.png" id="9_y26gl"]
 [ext_resource type="Texture2D" uid="uid://bscqcr0jmwpq6" path="res://image/Diamond.png" id="10_wwmx5"]
 [ext_resource type="Texture2D" uid="uid://cx6hf1tcuklsj" path="res://image/Os_Menu_image/Chassis_Os_Menu.png" id="12_n1odv"]
