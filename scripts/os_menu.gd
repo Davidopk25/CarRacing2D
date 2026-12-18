@@ -1,4 +1,4 @@
-extends Node2D
+extends Control
 # Предзагружаем сцену настроек
 var settings_scene = preload("res://scene/settings.tscn")
 var track_scene = preload("res://scene/track.tscn")
@@ -11,7 +11,7 @@ var track3_scene = preload("res://scene/Track3.tscn")
 var current_car: int = 0
 
 
-@onready var Carimg = $CarBlueprint
+@onready var Carimg = $Car/CarBlueprint
 @onready var map_text = $Race/Map_Name
 
 func _ready() -> void:

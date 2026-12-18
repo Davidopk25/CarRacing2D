@@ -1,4 +1,4 @@
-extends Node2D
+extends Control
 # Предзагружаем сцену настроек
 var settings_scene = preload("res://scene/settings.tscn")
 

@@ -1,6 +1,6 @@
-extends Node2D
+extends Control
 
-@onready var Carimg = $CarBlueprint
+@onready var Carimg = $Car/CarBlueprint
 
 var current_car: int = 0
 var gold = Global.player_gold

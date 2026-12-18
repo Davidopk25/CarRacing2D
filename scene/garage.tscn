@@ -1,54 +1,54 @@
-[gd_scene format=3 uid="uid://bwug032y2n5jc"]
+[gd_scene format=3 uid="uid://4hnyephvbaj1"]
 
-[ext_resource type="Texture2D" uid="uid://dhw85d4r57kt1" path="res://image/Os_Menu_image/BG_Os_Menu.jpg" id="1_ldun4"]
-[ext_resource type="Script" uid="uid://ctfk3cygrue7n" path="res://scripts/garage.gd" id="1_vnf3a"]
-[ext_resource type="Texture2D" uid="uid://b2yshaov11yeb" path="res://image/Garage/cars/Silvia/2.png" id="3_3o0nm"]
-[ext_resource type="Texture2D" uid="uid://c0ils37wsbpkt" path="res://icon.svg" id="4_ldun4"]
-[ext_resource type="Texture2D" uid="uid://cpvetmc4kn0th" path="res://image/Garage/cars/Silvia/1.png" id="7_q0pdc"]
-[ext_resource type="Texture2D" uid="uid://0yay8fk2fbr2" path="res://image/Garage/cars/Porsche/1.png" id="8_3o0nm"]
-[ext_resource type="Texture2D" uid="uid://xihgl3rww2ac" path="res://image/Coin.png" id="8_cilel"]
-[ext_resource type="Texture2D" uid="uid://csqxhqr5w6g1w" path="res://image/Garage/Select_Garage.png" id="8_sjabv"]
-[ext_resource type="Texture2D" uid="uid://t80k3owhfo47" path="res://image/Garage/cars/Ferrari/1.png" id="9_oihwm"]
-[ext_resource type="Texture2D" uid="uid://bscqcr0jmwpq6" path="res://image/Diamond.png" id="9_pfdqo"]
-[ext_resource type="Texture2D" uid="uid://4y156c2vv24s" path="res://image/Profile.png" id="10_xp3ex"]
+[ext_resource type="Texture2D" uid="uid://dhw85d4r57kt1" path="res://image/Os_Menu_image/BG_Os_Menu.jpg" id="1_3g24u"]
+[ext_resource type="Script" uid="uid://b3bstm2n3x34q" path="res://scripts/garage.gd" id="1_3o0nm"]
+[ext_resource type="Texture2D" uid="uid://b2yshaov11yeb" path="res://image/Garage/cars/Silvia/2.png" id="2_rj1cd"]
+[ext_resource type="Texture2D" uid="uid://xihgl3rww2ac" path="res://image/Coin.png" id="3_4erxq"]
+[ext_resource type="Texture2D" uid="uid://bscqcr0jmwpq6" path="res://image/Diamond.png" id="4_hidyh"]
+[ext_resource type="Texture2D" uid="uid://4y156c2vv24s" path="res://image/Profile.png" id="5_ld8hg"]
+[ext_resource type="Texture2D" uid="uid://cpvetmc4kn0th" path="res://image/Garage/cars/Silvia/1.png" id="6_nb4co"]
+[ext_resource type="Texture2D" uid="uid://0yay8fk2fbr2" path="res://image/Garage/cars/Porsche/1.png" id="7_e4440"]
+[ext_resource type="Texture2D" uid="uid://t80k3owhfo47" path="res://image/Garage/cars/Ferrari/1.png" id="8_lx1mi"]
+[ext_resource type="Texture2D" uid="uid://c0ils37wsbpkt" path="res://icon.svg" id="9_hlqsk"]
+[ext_resource type="Texture2D" uid="uid://csqxhqr5w6g1w" path="res://image/Garage/Select_Garage.png" id="10_rijse"]
 
-[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_gums7"]
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_q0pdc"]
 
-[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_g7lur"]
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_3o0nm"]
 
-[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_u5wa8"]
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_oihwm"]
 
-[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_24ron"]
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_yvylx"]
 
-[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_jv5qs"]
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_gi220"]
 
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_y26gl"]
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_d7nk8"]
 bg_color = Color(0.015142252, 0.020410594, 0.03228843, 0.7294118)
 corner_radius_bottom_left = 8888
 
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_24ron"]
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_v8kew"]
 bg_color = Color(0.09411765, 0.11372549, 0.14901961, 0.7294118)
 corner_radius_top_left = 6
 corner_radius_bottom_left = 6
 
-[sub_resource type="FontVariation" id="FontVariation_u5wa8"]
+[sub_resource type="FontVariation" id="FontVariation_355uw"]
 spacing_glyph = -2
 
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_5ie5f"]
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_cilel"]
 bg_color = Color(0.047058824, 0.05882353, 0.08235294, 1)
 corner_radius_top_left = 2
 corner_radius_top_right = 2
 corner_radius_bottom_right = 2
 corner_radius_bottom_left = 2
 
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_m1gxf"]
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_pfdqo"]
 bg_color = Color(0.9372549, 0.6862745, 0.19215687, 1)
 corner_radius_top_left = 2
 corner_radius_top_right = 2
 corner_radius_bottom_right = 2
 corner_radius_bottom_left = 2
 
-[sub_resource type="FontFile" id="FontFile_6kcgk"]
+[sub_resource type="FontFile" id="FontFile_xp3ex"]
 subpixel_positioning = 0
 msdf_pixel_range = 14
 msdf_size = 128
@@ -142,7 +142,7 @@ cache/0/2/0/underline_position = 0.0
 cache/0/2/0/underline_thickness = 0.0
 cache/0/2/0/scale = 1.0
 
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_vnf3a"]
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_c5v27"]
 bg_color = Color(0.654902, 0.6666667, 0.7019608, 1)
 border_width_left = 3
 border_width_top = 3
@@ -156,7 +156,7 @@ corner_radius_bottom_left = 7
 shadow_color = Color(0, 0, 0, 1)
 shadow_size = 3
 
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_yvylx"]
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_6rhii"]
 bg_color = Color(0.46078396, 0.47339386, 0.5114714, 1)
 border_width_left = 3
 border_width_top = 3
@@ -170,7 +170,7 @@ corner_radius_bottom_left = 7
 shadow_color = Color(0, 0, 0, 1)
 shadow_size = 3
 
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_gi220"]
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_hspvn"]
 bg_color = Color(0.5737409, 0.5896065, 0.62524676, 1)
 border_width_left = 3
 border_width_top = 3
@@ -184,7 +184,7 @@ corner_radius_bottom_left = 7
 shadow_color = Color(0, 0, 0, 1)
 shadow_size = 3
 
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_sja1l"]
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_5e8jp"]
 bg_color = Color(0.39016426, 0.4045425, 0.4405466, 1)
 border_width_left = 3
 border_width_top = 3
@@ -198,7 +198,7 @@ corner_radius_bottom_left = 7
 shadow_color = Color(0, 0, 0, 1)
 shadow_size = 3
 
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_sjabv"]
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_3p0g6"]
 bg_color = Color(0.42352942, 0.44313726, 0.5176471, 1)
 border_width_left = 3
 border_width_top = 3
@@ -212,13 +212,13 @@ corner_radius_bottom_left = 7
 shadow_color = Color(0, 0, 0, 1)
 shadow_size = 3
 
-[sub_resource type="FontVariation" id="FontVariation_sja1l"]
+[sub_resource type="FontVariation" id="FontVariation_j31p8"]
 spacing_glyph = -2
 
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_dxr5g"]
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_gfrw1"]
 bg_color = Color(0.00566115, 0.0056611523, 0.005661145, 0.45490196)
 
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_oihwm"]
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_qwr18"]
 bg_color = Color(0.17254902, 0.21176471, 0.25490198, 1)
 border_width_left = 2
 border_width_top = 2
@@ -230,10 +230,10 @@ corner_radius_top_right = 7
 corner_radius_bottom_right = 7
 corner_radius_bottom_left = 7
 
-[sub_resource type="FontVariation" id="FontVariation_yvylx"]
+[sub_resource type="FontVariation" id="FontVariation_8fv62"]
 spacing_glyph = -2
 
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_q0pdc"]
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_hqdbs"]
 bg_color = Color(0.39016426, 0.4045425, 0.4405466, 1)
 border_width_left = 3
 border_width_top = 3
@@ -247,7 +247,7 @@ corner_radius_bottom_left = 7
 shadow_color = Color(0, 0, 0, 1)
 shadow_size = 3
 
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_3o0nm"]
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_s5f7m"]
 bg_color = Color(0.39016426, 0.4045425, 0.4405466, 1)
 border_width_left = 3
 border_width_top = 3
@@ -261,73 +261,90 @@ corner_radius_bottom_left = 7
 shadow_color = Color(0, 0, 0, 1)
 shadow_size = 3
 
-[sub_resource type="FontVariation" id="FontVariation_sjabv"]
+[sub_resource type="FontVariation" id="FontVariation_38032"]
 spacing_glyph = -2
 
-[node name="Garge" type="Node2D" unique_id=356318374]
-script = ExtResource("1_vnf3a")
-
-[node name="Background" type="TextureRect" parent="." unique_id=181881570]
+[node name="Control" type="Control" unique_id=1935584569]
+layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
-offset_left = -640.0
-offset_top = -344.0
-offset_right = 640.0
-offset_bottom = 344.0
 grow_horizontal = 2
 grow_vertical = 2
-texture = ExtResource("1_ldun4")
+script = ExtResource("1_3o0nm")
+
+[node name="Background" type="TextureRect" parent="." unique_id=1613195467]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("1_3g24u")
 expand_mode = 1
 stretch_mode = 6
-metadata/_edit_use_anchors_ = true
 
-[node name="Camera2D" type="Camera2D" parent="." unique_id=27162456]
+[node name="Car" type="Control" parent="." unique_id=392475904]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -320.0
+offset_top = -164.0
+offset_right = 320.0
+offset_bottom = 84.0
+grow_horizontal = 2
+grow_vertical = 2
 
-[node name="CarBlueprint" type="Sprite2D" parent="." unique_id=992085702]
-position = Vector2(1.9073486e-06, -27.000002)
+[node name="CarBlueprint" type="Sprite2D" parent="Car" unique_id=331542485]
+position = Vector2(356.00006, 140.00002)
 scale = Vector2(0.9093481, 0.8903302)
-texture = ExtResource("3_3o0nm")
+texture = ExtResource("2_rj1cd")
 
-[node name="Settings" type="Button" parent="." unique_id=1650806699]
+[node name="Settings" type="Button" parent="." unique_id=1289636141]
+layout_mode = 0
 offset_left = -608.0
 offset_top = -312.0
 offset_right = -544.0
 offset_bottom = -248.0
-theme_override_styles/normal = SubResource("StyleBoxEmpty_gums7")
-theme_override_styles/pressed = SubResource("StyleBoxEmpty_g7lur")
-theme_override_styles/hover = SubResource("StyleBoxEmpty_u5wa8")
-theme_override_styles/disabled = SubResource("StyleBoxEmpty_24ron")
-theme_override_styles/focus = SubResource("StyleBoxEmpty_jv5qs")
+theme_override_styles/normal = SubResource("StyleBoxEmpty_q0pdc")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_3o0nm")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_oihwm")
+theme_override_styles/disabled = SubResource("StyleBoxEmpty_yvylx")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_gi220")
 icon_alignment = 1
 expand_icon = true
-metadata/_edit_use_anchors_ = true
 
-[node name="Profile" type="Button" parent="." unique_id=897402263]
-offset_left = 500.0
-offset_top = -312.0
-offset_right = 564.0
-offset_bottom = -248.0
-theme_override_styles/normal = SubResource("StyleBoxEmpty_gums7")
-theme_override_styles/pressed = SubResource("StyleBoxEmpty_g7lur")
-theme_override_styles/hover = SubResource("StyleBoxEmpty_u5wa8")
-theme_override_styles/disabled = SubResource("StyleBoxEmpty_24ron")
-theme_override_styles/focus = SubResource("StyleBoxEmpty_jv5qs")
+[node name="Profile" type="Button" parent="." unique_id=1400863143]
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -96.0
+offset_top = 32.0
+offset_right = -32.0
+offset_bottom = 96.0
+grow_horizontal = 0
+theme_override_styles/normal = SubResource("StyleBoxEmpty_q0pdc")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_3o0nm")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_oihwm")
+theme_override_styles/disabled = SubResource("StyleBoxEmpty_yvylx")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_gi220")
 icon_alignment = 1
 expand_icon = true
-metadata/_edit_use_anchors_ = true
 
-[node name="Resourses" type="Panel" parent="Profile" unique_id=405989889]
+[node name="Resourses" type="Panel" parent="Profile" unique_id=1198769681]
 layout_mode = 0
 offset_left = -120.0
 offset_top = 8.0
 offset_right = 48.0
 offset_bottom = 56.0
 mouse_filter = 2
-theme_override_styles/panel = SubResource("StyleBoxFlat_y26gl")
-metadata/_edit_use_anchors_ = true
+theme_override_styles/panel = SubResource("StyleBoxFlat_d7nk8")
 
-[node name="Coin_label" type="Label" parent="Profile/Resourses" unique_id=794374137]
+[node name="Coin_label" type="Label" parent="Profile/Resourses" unique_id=537816114]
 layout_mode = 1
 anchors_preset = -1
 anchor_left = 0.71400005
@@ -343,14 +360,13 @@ theme_override_font_sizes/font_size = 15
 text = "0"
 horizontal_alignment = 2
 vertical_alignment = 1
-metadata/_edit_use_anchors_ = true
 
-[node name="Coin" type="Sprite2D" parent="Profile/Resourses/Coin_label" unique_id=737036406]
+[node name="Coin" type="Sprite2D" parent="Profile/Resourses/Coin_label" unique_id=209416706]
 position = Vector2(124, 10)
 scale = Vector2(0.0234375, 0.0234375)
-texture = ExtResource("8_cilel")
+texture = ExtResource("3_4erxq")
 
-[node name="Diamond_label" type="Label" parent="Profile/Resourses" unique_id=2007056889]
+[node name="Diamond_label" type="Label" parent="Profile/Resourses" unique_id=1583185858]
 layout_mode = 1
 anchors_preset = -1
 anchor_left = 0.71400005
@@ -365,14 +381,13 @@ theme_override_font_sizes/font_size = 15
 text = "0"
 horizontal_alignment = 2
 vertical_alignment = 1
-metadata/_edit_use_anchors_ = true
 
-[node name="Diamond" type="Sprite2D" parent="Profile/Resourses/Diamond_label" unique_id=763395476]
+[node name="Diamond" type="Sprite2D" parent="Profile/Resourses/Diamond_label" unique_id=1732248022]
 position = Vector2(124, 12)
 scale = Vector2(0.0234375, 0.0234375)
-texture = ExtResource("9_pfdqo")
+texture = ExtResource("4_hidyh")
 
-[node name="Profile_img" type="TextureRect" parent="Profile/Resourses" unique_id=1151805297]
+[node name="Profile_img" type="TextureRect" parent="Profile/Resourses" unique_id=1836174417]
 layout_mode = 1
 anchors_preset = -1
 anchor_left = 0.467
@@ -385,19 +400,25 @@ offset_right = 506.07153
 offset_bottom = 959.74304
 scale = Vector2(0.2, 0.2)
 mouse_filter = 2
-texture = ExtResource("10_xp3ex")
+texture = ExtResource("5_ld8hg")
 expand_mode = 1
-metadata/_edit_use_anchors_ = true
 
-[node name="Stats" type="Panel" parent="." unique_id=619390259]
-offset_left = 264.0
-offset_top = -216.0
-offset_right = 637.0
-offset_bottom = 40.0
-theme_override_styles/panel = SubResource("StyleBoxFlat_24ron")
-metadata/_edit_use_anchors_ = true
+[node name="Stats" type="Panel" parent="." unique_id=1306181937]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 1.0
+anchor_top = 0.45700002
+anchor_right = 1.0
+anchor_bottom = 0.45700002
+offset_left = -320.0
+offset_top = -184.13602
+offset_right = 53.0
+offset_bottom = 71.86398
+grow_horizontal = 0
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_v8kew")
 
-[node name="Stats_label" type="Label" parent="Stats" unique_id=774473419]
+[node name="Stats_label" type="Label" parent="Stats" unique_id=1633787349]
 layout_mode = 1
 anchors_preset = -1
 anchor_left = 0.43120643
@@ -410,14 +431,13 @@ offset_right = 140.16
 offset_bottom = 19.119999
 scale = Vector2(0.92, 1)
 theme_override_constants/outline_size = 2
-theme_override_fonts/font = SubResource("FontVariation_u5wa8")
+theme_override_fonts/font = SubResource("FontVariation_355uw")
 theme_override_font_sizes/font_size = 25
 text = "statistics.os.menu"
 horizontal_alignment = 1
 vertical_alignment = 1
-metadata/_edit_use_anchors_ = true
 
-[node name="Speed_bar" type="ProgressBar" parent="Stats" unique_id=252657164]
+[node name="Speed_bar" type="ProgressBar" parent="Stats" unique_id=2085417874]
 layout_mode = 1
 anchors_preset = -1
 anchor_left = 0.044000003
@@ -431,13 +451,12 @@ offset_bottom = -0.9200058
 grow_horizontal = 2
 scale = Vector2(0.92, 1)
 theme_override_font_sizes/font_size = 1
-theme_override_styles/background = SubResource("StyleBoxFlat_5ie5f")
-theme_override_styles/fill = SubResource("StyleBoxFlat_m1gxf")
+theme_override_styles/background = SubResource("StyleBoxFlat_cilel")
+theme_override_styles/fill = SubResource("StyleBoxFlat_pfdqo")
 max_value = 500.0
 value = 50.0
-metadata/_edit_use_anchors_ = true
 
-[node name="Speed_stat" type="Label" parent="Stats/Speed_bar" unique_id=92063063]
+[node name="Speed_stat" type="Label" parent="Stats/Speed_bar" unique_id=1376164542]
 layout_mode = 1
 anchors_preset = -1
 anchor_left = 0.416
@@ -449,14 +468,13 @@ offset_top = -35.28
 offset_right = 163.51999
 offset_bottom = -7.2799983
 theme_override_constants/outline_size = 2
-theme_override_fonts/font = SubResource("FontVariation_u5wa8")
+theme_override_fonts/font = SubResource("FontVariation_355uw")
 theme_override_font_sizes/font_size = 20
 text = "0"
 horizontal_alignment = 2
 vertical_alignment = 1
-metadata/_edit_use_anchors_ = true
 
-[node name="Speed_label" type="Label" parent="Stats/Speed_bar" unique_id=1426599401]
+[node name="Speed_label" type="Label" parent="Stats/Speed_bar" unique_id=2051564438]
 layout_mode = 1
 anchors_preset = -1
 anchor_left = 0.48200002
@@ -468,13 +486,12 @@ offset_top = -34.42
 offset_right = -11.960007
 offset_bottom = -6.419998
 theme_override_constants/outline_size = 2
-theme_override_fonts/font = SubResource("FontVariation_u5wa8")
+theme_override_fonts/font = SubResource("FontVariation_355uw")
 theme_override_font_sizes/font_size = 20
 text = "speed.os.menu"
 vertical_alignment = 1
-metadata/_edit_use_anchors_ = true
 
-[node name="Acceleration_bar" type="ProgressBar" parent="Stats" unique_id=1826297487]
+[node name="Acceleration_bar" type="ProgressBar" parent="Stats" unique_id=1055258017]
 layout_mode = 1
 anchors_preset = -1
 anchor_left = 0.044000003
@@ -487,15 +504,14 @@ offset_right = -47.860016
 offset_bottom = 48.079994
 grow_horizontal = 2
 scale = Vector2(0.92, 1)
-theme_override_fonts/font = SubResource("FontFile_6kcgk")
+theme_override_fonts/font = SubResource("FontFile_xp3ex")
 theme_override_font_sizes/font_size = 1
-theme_override_styles/background = SubResource("StyleBoxFlat_5ie5f")
-theme_override_styles/fill = SubResource("StyleBoxFlat_m1gxf")
+theme_override_styles/background = SubResource("StyleBoxFlat_cilel")
+theme_override_styles/fill = SubResource("StyleBoxFlat_pfdqo")
 max_value = 10.0
 value = 10.0
-metadata/_edit_use_anchors_ = true
 
-[node name="Acceleration_stat" type="Label" parent="Stats/Acceleration_bar" unique_id=1597495227]
+[node name="Acceleration_stat" type="Label" parent="Stats/Acceleration_bar" unique_id=120589041]
 layout_mode = 1
 anchors_preset = -1
 anchor_left = 0.416
@@ -507,14 +523,13 @@ offset_top = -35.28
 offset_right = 163.51999
 offset_bottom = -7.2799983
 theme_override_constants/outline_size = 2
-theme_override_fonts/font = SubResource("FontVariation_u5wa8")
+theme_override_fonts/font = SubResource("FontVariation_355uw")
 theme_override_font_sizes/font_size = 20
 text = "0"
 horizontal_alignment = 2
 vertical_alignment = 1
-metadata/_edit_use_anchors_ = true
 
-[node name="Acceleration_label" type="Label" parent="Stats/Acceleration_bar" unique_id=1672802095]
+[node name="Acceleration_label" type="Label" parent="Stats/Acceleration_bar" unique_id=2022748605]
 layout_mode = 1
 anchors_preset = -1
 anchor_left = 0.48200002
@@ -526,13 +541,12 @@ offset_top = -34.42
 offset_right = -14.960007
 offset_bottom = -6.419998
 theme_override_constants/outline_size = 2
-theme_override_fonts/font = SubResource("FontVariation_u5wa8")
+theme_override_fonts/font = SubResource("FontVariation_355uw")
 theme_override_font_sizes/font_size = 20
 text = "acceleration.os.menu"
 vertical_alignment = 1
-metadata/_edit_use_anchors_ = true
 
-[node name="Handling_bar" type="ProgressBar" parent="Stats" unique_id=1878911558]
+[node name="Handling_bar" type="ProgressBar" parent="Stats" unique_id=1096090819]
 layout_mode = 1
 anchors_preset = -1
 anchor_left = 0.044000003
@@ -545,15 +559,14 @@ offset_right = -47.600006
 offset_bottom = 96.079994
 grow_horizontal = 2
 scale = Vector2(0.92, 1)
-theme_override_fonts/font = SubResource("FontFile_6kcgk")
+theme_override_fonts/font = SubResource("FontFile_xp3ex")
 theme_override_font_sizes/font_size = 1
-theme_override_styles/background = SubResource("StyleBoxFlat_5ie5f")
-theme_override_styles/fill = SubResource("StyleBoxFlat_m1gxf")
+theme_override_styles/background = SubResource("StyleBoxFlat_cilel")
+theme_override_styles/fill = SubResource("StyleBoxFlat_pfdqo")
 max_value = 10.0
 value = 10.0
-metadata/_edit_use_anchors_ = true
 
-[node name="Handling_stat" type="Label" parent="Stats/Handling_bar" unique_id=839232122]
+[node name="Handling_stat" type="Label" parent="Stats/Handling_bar" unique_id=108315287]
 layout_mode = 1
 anchors_preset = -1
 anchor_left = 0.416
@@ -565,14 +578,13 @@ offset_top = -35.28
 offset_right = 163.51999
 offset_bottom = -7.2799983
 theme_override_constants/outline_size = 2
-theme_override_fonts/font = SubResource("FontVariation_u5wa8")
+theme_override_fonts/font = SubResource("FontVariation_355uw")
 theme_override_font_sizes/font_size = 20
 text = "0"
 horizontal_alignment = 2
 vertical_alignment = 1
-metadata/_edit_use_anchors_ = true
 
-[node name="Handling_label" type="Label" parent="Stats/Handling_bar" unique_id=990028294]
+[node name="Handling_label" type="Label" parent="Stats/Handling_bar" unique_id=443907716]
 layout_mode = 1
 anchors_preset = -1
 anchor_left = 0.48200002
@@ -584,13 +596,12 @@ offset_top = -34.42
 offset_right = -15.2200165
 offset_bottom = -6.419998
 theme_override_constants/outline_size = 2
-theme_override_fonts/font = SubResource("FontVariation_u5wa8")
+theme_override_fonts/font = SubResource("FontVariation_355uw")
 theme_override_font_sizes/font_size = 20
 text = "management.os.menu"
 vertical_alignment = 1
-metadata/_edit_use_anchors_ = true
 
-[node name="Braking_bar" type="ProgressBar" parent="Stats" unique_id=223794828]
+[node name="Braking_bar" type="ProgressBar" parent="Stats" unique_id=715326019]
 layout_mode = 1
 anchors_preset = -1
 anchor_left = 0.044000003
@@ -603,15 +614,14 @@ offset_right = -47.860016
 offset_bottom = 144.07999
 grow_horizontal = 2
 scale = Vector2(0.92, 1)
-theme_override_fonts/font = SubResource("FontFile_6kcgk")
+theme_override_fonts/font = SubResource("FontFile_xp3ex")
 theme_override_font_sizes/font_size = 1
-theme_override_styles/background = SubResource("StyleBoxFlat_5ie5f")
-theme_override_styles/fill = SubResource("StyleBoxFlat_m1gxf")
+theme_override_styles/background = SubResource("StyleBoxFlat_cilel")
+theme_override_styles/fill = SubResource("StyleBoxFlat_pfdqo")
 max_value = 10.0
 value = 10.0
-metadata/_edit_use_anchors_ = true
 
-[node name="Braking_stat" type="Label" parent="Stats/Braking_bar" unique_id=536357795]
+[node name="Braking_stat" type="Label" parent="Stats/Braking_bar" unique_id=1315084946]
 layout_mode = 1
 anchors_preset = -1
 anchor_left = 0.416
@@ -623,14 +633,13 @@ offset_top = -35.28
 offset_right = 163.51999
 offset_bottom = -7.2799983
 theme_override_constants/outline_size = 2
-theme_override_fonts/font = SubResource("FontVariation_u5wa8")
+theme_override_fonts/font = SubResource("FontVariation_355uw")
 theme_override_font_sizes/font_size = 20
 text = "0"
 horizontal_alignment = 2
 vertical_alignment = 1
-metadata/_edit_use_anchors_ = true
 
-[node name="Braking_label" type="Label" parent="Stats/Braking_bar" unique_id=1645484300]
+[node name="Braking_label" type="Label" parent="Stats/Braking_bar" unique_id=622350360]
 layout_mode = 1
 anchors_preset = -1
 anchor_left = 0.48200002
@@ -642,36 +651,36 @@ offset_top = -34.42
 offset_right = -14.960007
 offset_bottom = -6.419998
 theme_override_constants/outline_size = 2
-theme_override_fonts/font = SubResource("FontVariation_u5wa8")
+theme_override_fonts/font = SubResource("FontVariation_355uw")
 theme_override_font_sizes/font_size = 20
 text = "braking.os.menu"
 vertical_alignment = 1
-metadata/_edit_use_anchors_ = true
 
-[node name="Car1" type="Button" parent="." unique_id=513607646]
-anchors_preset = -1
+[node name="Car1" type="Button" parent="." unique_id=272583229]
+layout_mode = 1
+anchors_preset = 7
 anchor_left = 0.5
-anchor_top = 0.5
+anchor_top = 1.0
 anchor_right = 0.5
-anchor_bottom = 0.5
-offset_left = -568.0
-offset_top = 144.0
-offset_right = -341.2428
-offset_bottom = 303.92627
+anchor_bottom = 1.0
+offset_left = -555.0
+offset_top = -184.0
+offset_right = -328.24277
+offset_bottom = -24.07373
 grow_horizontal = 2
-grow_vertical = 2
+grow_vertical = 0
 scale = Vector2(0.94784087, 1.0129666)
-theme_override_styles/normal = SubResource("StyleBoxFlat_vnf3a")
-theme_override_styles/pressed = SubResource("StyleBoxFlat_yvylx")
-theme_override_styles/hover = SubResource("StyleBoxFlat_gi220")
-theme_override_styles/disabled = SubResource("StyleBoxFlat_sja1l")
+theme_override_styles/normal = SubResource("StyleBoxFlat_c5v27")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_6rhii")
+theme_override_styles/hover = SubResource("StyleBoxFlat_hspvn")
+theme_override_styles/disabled = SubResource("StyleBoxFlat_5e8jp")
 
-[node name="CarPngImage4195349310" type="Sprite2D" parent="Car1" unique_id=1919646559]
+[node name="CarPngImage4195349310" type="Sprite2D" parent="Car1" unique_id=973299832]
 position = Vector2(113.32935, 56)
 scale = Vector2(0.39290023, 0.38037717)
-texture = ExtResource("7_q0pdc")
+texture = ExtResource("6_nb4co")
 
-[node name="Panel2" type="Panel" parent="Car1" unique_id=1137640324]
+[node name="Panel2" type="Panel" parent="Car1" unique_id=705436653]
 layout_mode = 1
 anchors_preset = -1
 anchor_left = 0.5
@@ -683,9 +692,9 @@ offset_top = 56.82911
 offset_right = 108.63043
 offset_bottom = 96.82911
 mouse_filter = 2
-theme_override_styles/panel = SubResource("StyleBoxFlat_sjabv")
+theme_override_styles/panel = SubResource("StyleBoxFlat_3p0g6")
 
-[node name="Car_label" type="Label" parent="Car1" unique_id=392586272]
+[node name="Car_label" type="Label" parent="Car1" unique_id=94114776]
 layout_mode = 1
 anchors_preset = -1
 anchor_left = 0.5
@@ -697,36 +706,37 @@ offset_top = 57.267437
 offset_right = 105.28009
 offset_bottom = 95.26744
 theme_override_constants/outline_size = 2
-theme_override_fonts/font = SubResource("FontVariation_sja1l")
+theme_override_fonts/font = SubResource("FontVariation_j31p8")
 theme_override_font_sizes/font_size = 25
 text = "Nissan Silvia S15"
 horizontal_alignment = 1
 vertical_alignment = 1
 
-[node name="Car2" type="Button" parent="." unique_id=433601670]
-anchors_preset = -1
+[node name="Car2" type="Button" parent="." unique_id=2092686234]
+layout_mode = 1
+anchors_preset = 7
 anchor_left = 0.5
-anchor_top = 0.5
+anchor_top = 1.0
 anchor_right = 0.5
-anchor_bottom = 0.5
-offset_left = -336.0
-offset_top = 144.0
-offset_right = -109.2428
-offset_bottom = 303.92627
+anchor_bottom = 1.0
+offset_left = -330.0
+offset_top = -184.0
+offset_right = -103.2428
+offset_bottom = -24.07373
 grow_horizontal = 2
-grow_vertical = 2
+grow_vertical = 0
 scale = Vector2(0.94784087, 1.0129666)
-theme_override_styles/normal = SubResource("StyleBoxFlat_vnf3a")
-theme_override_styles/pressed = SubResource("StyleBoxFlat_yvylx")
-theme_override_styles/hover = SubResource("StyleBoxFlat_gi220")
-theme_override_styles/disabled = SubResource("StyleBoxFlat_sja1l")
+theme_override_styles/normal = SubResource("StyleBoxFlat_c5v27")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_6rhii")
+theme_override_styles/hover = SubResource("StyleBoxFlat_hspvn")
+theme_override_styles/disabled = SubResource("StyleBoxFlat_5e8jp")
 
-[node name="CarPngImage4195349310" type="Sprite2D" parent="Car2" unique_id=553021586]
+[node name="CarPngImage4195349310" type="Sprite2D" parent="Car2" unique_id=719774626]
 position = Vector2(113.32935, 56)
 scale = Vector2(0.38007092, 0.38200265)
-texture = ExtResource("8_3o0nm")
+texture = ExtResource("7_e4440")
 
-[node name="Panel2" type="Panel" parent="Car2" unique_id=1087002995]
+[node name="Panel2" type="Panel" parent="Car2" unique_id=2029511792]
 layout_mode = 1
 anchors_preset = -1
 anchor_left = 0.5
@@ -738,9 +748,9 @@ offset_top = 56.82911
 offset_right = 108.63043
 offset_bottom = 96.82911
 mouse_filter = 2
-theme_override_styles/panel = SubResource("StyleBoxFlat_sjabv")
+theme_override_styles/panel = SubResource("StyleBoxFlat_3p0g6")
 
-[node name="Car_label" type="Label" parent="Car2" unique_id=1360587639]
+[node name="Car_label" type="Label" parent="Car2" unique_id=1574055408]
 layout_mode = 1
 anchors_preset = -1
 anchor_left = 0.5
@@ -752,13 +762,13 @@ offset_top = 57.267437
 offset_right = 105.280106
 offset_bottom = 95.26744
 theme_override_constants/outline_size = 2
-theme_override_fonts/font = SubResource("FontVariation_sja1l")
+theme_override_fonts/font = SubResource("FontVariation_j31p8")
 theme_override_font_sizes/font_size = 25
 text = "Porsche 911"
 horizontal_alignment = 1
 vertical_alignment = 1
 
-[node name="Lock" type="Button" parent="Car2" unique_id=1287244063]
+[node name="Lock" type="Button" parent="Car2" unique_id=923311779]
 layout_mode = 1
 anchors_preset = -1
 anchor_left = 0.5
@@ -772,9 +782,9 @@ offset_bottom = 78.013985
 grow_horizontal = 2
 grow_vertical = 2
 scale = Vector2(0.98784083, 1.0129666)
-theme_override_styles/normal = SubResource("StyleBoxFlat_dxr5g")
+theme_override_styles/normal = SubResource("StyleBoxFlat_gfrw1")
 
-[node name="Panel2" type="Panel" parent="Car2/Lock" unique_id=1864058850]
+[node name="Panel2" type="Panel" parent="Car2/Lock" unique_id=329051089]
 layout_mode = 1
 anchors_preset = -1
 anchor_left = 0.45651665
@@ -786,10 +796,9 @@ offset_top = -13.152008
 offset_right = 72.0
 offset_bottom = 21.147995
 mouse_filter = 2
-theme_override_styles/panel = SubResource("StyleBoxFlat_oihwm")
-metadata/_edit_use_anchors_ = true
+theme_override_styles/panel = SubResource("StyleBoxFlat_qwr18")
 
-[node name="Engine_price" type="Label" parent="Car2/Lock/Panel2" unique_id=1334238464]
+[node name="Engine_price" type="Label" parent="Car2/Lock/Panel2" unique_id=1928739421]
 layout_mode = 1
 anchors_preset = -1
 anchor_left = 0.722
@@ -801,42 +810,42 @@ offset_top = -17.757996
 offset_right = 18.03199
 offset_bottom = 17.242004
 theme_override_constants/outline_size = 2
-theme_override_fonts/font = SubResource("FontVariation_yvylx")
+theme_override_fonts/font = SubResource("FontVariation_8fv62")
 theme_override_font_sizes/font_size = 25
 text = "25000"
 horizontal_alignment = 1
 vertical_alignment = 1
-metadata/_edit_use_anchors_ = true
 
-[node name="Coin" type="Sprite2D" parent="Car2/Lock/Panel2/Engine_price" unique_id=1485598522]
+[node name="Coin" type="Sprite2D" parent="Car2/Lock/Panel2/Engine_price" unique_id=1733119668]
 position = Vector2(108.62598, 18.15039)
 scale = Vector2(0.031250015, 0.031250015)
-texture = ExtResource("8_cilel")
+texture = ExtResource("3_4erxq")
 
-[node name="Car3" type="Button" parent="." unique_id=867554901]
-anchors_preset = -1
+[node name="Car3" type="Button" parent="." unique_id=2099916686]
+layout_mode = 1
+anchors_preset = 7
 anchor_left = 0.5
-anchor_top = 0.5
+anchor_top = 1.0
 anchor_right = 0.5
-anchor_bottom = 0.5
-offset_left = -102.0
-offset_top = 144.0
-offset_right = 124.7572
-offset_bottom = 303.92627
+anchor_bottom = 1.0
+offset_left = -104.3786
+offset_top = -183.92624
+offset_right = 122.3786
+offset_bottom = -24.0
 grow_horizontal = 2
-grow_vertical = 2
+grow_vertical = 0
 scale = Vector2(0.94784087, 1.0129666)
-theme_override_styles/normal = SubResource("StyleBoxFlat_vnf3a")
-theme_override_styles/pressed = SubResource("StyleBoxFlat_yvylx")
-theme_override_styles/hover = SubResource("StyleBoxFlat_gi220")
-theme_override_styles/disabled = SubResource("StyleBoxFlat_sja1l")
+theme_override_styles/normal = SubResource("StyleBoxFlat_c5v27")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_6rhii")
+theme_override_styles/hover = SubResource("StyleBoxFlat_hspvn")
+theme_override_styles/disabled = SubResource("StyleBoxFlat_5e8jp")
 
-[node name="CarPngImage4195349310" type="Sprite2D" parent="Car3" unique_id=994037099]
+[node name="CarPngImage4195349310" type="Sprite2D" parent="Car3" unique_id=1793378982]
 position = Vector2(113.32935, 56)
 scale = Vector2(0.39373085, 0.3852957)
-texture = ExtResource("9_oihwm")
+texture = ExtResource("8_lx1mi")
 
-[node name="Panel2" type="Panel" parent="Car3" unique_id=1047839938]
+[node name="Panel2" type="Panel" parent="Car3" unique_id=1465607037]
 layout_mode = 1
 anchors_preset = -1
 anchor_left = 0.5
@@ -848,9 +857,9 @@ offset_top = 56.82911
 offset_right = 108.63043
 offset_bottom = 96.82911
 mouse_filter = 2
-theme_override_styles/panel = SubResource("StyleBoxFlat_sjabv")
+theme_override_styles/panel = SubResource("StyleBoxFlat_3p0g6")
 
-[node name="Car_label" type="Label" parent="Car3" unique_id=1420169811]
+[node name="Car_label" type="Label" parent="Car3" unique_id=1323886781]
 layout_mode = 1
 anchors_preset = -1
 anchor_left = 0.4244508
@@ -862,14 +871,13 @@ offset_top = 57.26744
 offset_right = 80.84485
 offset_bottom = 95.26743
 theme_override_constants/outline_size = 2
-theme_override_fonts/font = SubResource("FontVariation_sja1l")
+theme_override_fonts/font = SubResource("FontVariation_j31p8")
 theme_override_font_sizes/font_size = 25
 text = "Ferrari F40"
 horizontal_alignment = 1
 vertical_alignment = 1
-metadata/_edit_use_anchors_ = true
 
-[node name="Lock" type="Button" parent="Car3" unique_id=1809989781]
+[node name="Lock" type="Button" parent="Car3" unique_id=312882141]
 layout_mode = 1
 anchors_preset = -1
 anchor_left = 0.5
@@ -883,9 +891,9 @@ offset_bottom = 78.013985
 grow_horizontal = 2
 grow_vertical = 2
 scale = Vector2(0.98784083, 1.0129666)
-theme_override_styles/normal = SubResource("StyleBoxFlat_dxr5g")
+theme_override_styles/normal = SubResource("StyleBoxFlat_gfrw1")
 
-[node name="Panel2" type="Panel" parent="Car3/Lock" unique_id=1034083987]
+[node name="Panel2" type="Panel" parent="Car3/Lock" unique_id=1100067353]
 layout_mode = 1
 anchors_preset = -1
 anchor_left = 0.45651665
@@ -897,10 +905,9 @@ offset_top = -13.152008
 offset_right = 72.0
 offset_bottom = 21.147995
 mouse_filter = 2
-theme_override_styles/panel = SubResource("StyleBoxFlat_oihwm")
-metadata/_edit_use_anchors_ = true
+theme_override_styles/panel = SubResource("StyleBoxFlat_qwr18")
 
-[node name="Engine_price" type="Label" parent="Car3/Lock/Panel2" unique_id=1670272919]
+[node name="Engine_price" type="Label" parent="Car3/Lock/Panel2" unique_id=829387688]
 layout_mode = 1
 anchors_preset = -1
 anchor_left = 0.722
@@ -912,42 +919,42 @@ offset_top = -17.757996
 offset_right = 18.03199
 offset_bottom = 17.242004
 theme_override_constants/outline_size = 2
-theme_override_fonts/font = SubResource("FontVariation_yvylx")
+theme_override_fonts/font = SubResource("FontVariation_8fv62")
 theme_override_font_sizes/font_size = 25
 text = "75000"
 horizontal_alignment = 1
 vertical_alignment = 1
-metadata/_edit_use_anchors_ = true
 
-[node name="Coin" type="Sprite2D" parent="Car3/Lock/Panel2/Engine_price" unique_id=1685068448]
+[node name="Coin" type="Sprite2D" parent="Car3/Lock/Panel2/Engine_price" unique_id=2031509219]
 position = Vector2(108.62598, 18.15039)
 scale = Vector2(0.031250015, 0.031250015)
-texture = ExtResource("8_cilel")
+texture = ExtResource("3_4erxq")
 
-[node name="Car4" type="Button" parent="." unique_id=335932859]
-anchors_preset = -1
+[node name="Car4" type="Button" parent="." unique_id=292835506]
+layout_mode = 1
+anchors_preset = 7
 anchor_left = 0.5
-anchor_top = 0.5
+anchor_top = 1.0
 anchor_right = 0.5
-anchor_bottom = 0.5
-offset_left = 128.0
-offset_top = 144.0
-offset_right = 354.7572
-offset_bottom = 303.92627
+anchor_bottom = 1.0
+offset_left = 121.0
+offset_top = -184.0
+offset_right = 347.7572
+offset_bottom = -24.07373
 grow_horizontal = 2
-grow_vertical = 2
+grow_vertical = 0
 scale = Vector2(0.94784087, 1.0129666)
-theme_override_styles/normal = SubResource("StyleBoxFlat_vnf3a")
-theme_override_styles/disabled = SubResource("StyleBoxFlat_q0pdc")
+theme_override_styles/normal = SubResource("StyleBoxFlat_c5v27")
+theme_override_styles/disabled = SubResource("StyleBoxFlat_hqdbs")
 disabled = true
 
-[node name="CarPngImage4195349310" type="Sprite2D" parent="Car4" unique_id=292527186]
+[node name="CarPngImage4195349310" type="Sprite2D" parent="Car4" unique_id=346445696]
 visible = false
 position = Vector2(113.32935, 56)
 scale = Vector2(1.6457711, 0.7499999)
-texture = ExtResource("4_ldun4")
+texture = ExtResource("9_hlqsk")
 
-[node name="Panel2" type="Panel" parent="Car4" unique_id=1206875317]
+[node name="Panel2" type="Panel" parent="Car4" unique_id=1323970836]
 layout_mode = 1
 anchors_preset = -1
 anchor_left = 0.5
@@ -959,9 +966,9 @@ offset_top = 56.82911
 offset_right = 108.63043
 offset_bottom = 96.82911
 mouse_filter = 2
-theme_override_styles/panel = SubResource("StyleBoxFlat_sjabv")
+theme_override_styles/panel = SubResource("StyleBoxFlat_3p0g6")
 
-[node name="Car_label" type="Label" parent="Car4" unique_id=672597394]
+[node name="Car_label" type="Label" parent="Car4" unique_id=1436926943]
 layout_mode = 1
 anchors_preset = -1
 anchor_left = 0.42445084
@@ -973,14 +980,13 @@ offset_top = 57.26744
 offset_right = 80.84485
 offset_bottom = 95.26743
 theme_override_constants/outline_size = 2
-theme_override_fonts/font = SubResource("FontVariation_sja1l")
+theme_override_fonts/font = SubResource("FontVariation_j31p8")
 theme_override_font_sizes/font_size = 25
 text = "Locked"
 horizontal_alignment = 1
 vertical_alignment = 1
-metadata/_edit_use_anchors_ = true
 
-[node name="Lock" type="Button" parent="Car4" unique_id=719307794]
+[node name="Lock" type="Button" parent="Car4" unique_id=905464246]
 layout_mode = 1
 anchors_preset = -1
 anchor_left = 0.5
@@ -994,32 +1000,33 @@ offset_bottom = 78.013985
 grow_horizontal = 2
 grow_vertical = 2
 scale = Vector2(0.98784083, 1.0129666)
-theme_override_styles/normal = SubResource("StyleBoxFlat_dxr5g")
+theme_override_styles/normal = SubResource("StyleBoxFlat_gfrw1")
 
-[node name="Car5" type="Button" parent="." unique_id=218524372]
-anchors_preset = -1
+[node name="Car5" type="Button" parent="." unique_id=1767514499]
+layout_mode = 1
+anchors_preset = 7
 anchor_left = 0.5
-anchor_top = 0.5
+anchor_top = 1.0
 anchor_right = 0.5
-anchor_bottom = 0.5
-offset_left = 357.0
-offset_top = 144.0
-offset_right = 583.7572
-offset_bottom = 303.92627
+anchor_bottom = 1.0
+offset_left = 344.99994
+offset_top = -184.0
+offset_right = 571.7571
+offset_bottom = -24.07373
 grow_horizontal = 2
-grow_vertical = 2
+grow_vertical = 0
 scale = Vector2(0.94784087, 1.0129666)
-theme_override_styles/normal = SubResource("StyleBoxFlat_vnf3a")
-theme_override_styles/disabled = SubResource("StyleBoxFlat_3o0nm")
+theme_override_styles/normal = SubResource("StyleBoxFlat_c5v27")
+theme_override_styles/disabled = SubResource("StyleBoxFlat_s5f7m")
 disabled = true
 
-[node name="CarPngImage4195349310" type="Sprite2D" parent="Car5" unique_id=659755113]
+[node name="CarPngImage4195349310" type="Sprite2D" parent="Car5" unique_id=320562317]
 visible = false
 position = Vector2(113.32935, 56)
 scale = Vector2(1.6457711, 0.7499999)
-texture = ExtResource("4_ldun4")
+texture = ExtResource("9_hlqsk")
 
-[node name="Panel2" type="Panel" parent="Car5" unique_id=1548495111]
+[node name="Panel2" type="Panel" parent="Car5" unique_id=647591680]
 layout_mode = 1
 anchors_preset = -1
 anchor_left = 0.5
@@ -1031,9 +1038,9 @@ offset_top = 56.82911
 offset_right = 108.63043
 offset_bottom = 96.82911
 mouse_filter = 2
-theme_override_styles/panel = SubResource("StyleBoxFlat_sjabv")
+theme_override_styles/panel = SubResource("StyleBoxFlat_3p0g6")
 
-[node name="Car_label" type="Label" parent="Car5" unique_id=1040226330]
+[node name="Car_label" type="Label" parent="Car5" unique_id=1370709021]
 layout_mode = 1
 anchors_preset = -1
 anchor_left = 0.4244508
@@ -1045,14 +1052,13 @@ offset_top = 57.26744
 offset_right = 80.84485
 offset_bottom = 95.26743
 theme_override_constants/outline_size = 2
-theme_override_fonts/font = SubResource("FontVariation_sja1l")
+theme_override_fonts/font = SubResource("FontVariation_j31p8")
 theme_override_font_sizes/font_size = 25
 text = "Locked"
 horizontal_alignment = 1
 vertical_alignment = 1
-metadata/_edit_use_anchors_ = true
 
-[node name="Lock" type="Button" parent="Car5" unique_id=1419605490]
+[node name="Lock" type="Button" parent="Car5" unique_id=1524528286]
 layout_mode = 1
 anchors_preset = -1
 anchor_left = 0.5
@@ -1066,21 +1072,29 @@ offset_bottom = 78.013985
 grow_horizontal = 2
 grow_vertical = 2
 scale = Vector2(0.98784083, 1.0129666)
-theme_override_styles/normal = SubResource("StyleBoxFlat_dxr5g")
+theme_override_styles/normal = SubResource("StyleBoxFlat_gfrw1")
 
-[node name="Select" type="Button" parent="." unique_id=160478478]
+[node name="Select" type="Button" parent="." unique_id=1256829230]
 self_modulate = Color(1, 1, 1, 0)
-offset_left = 341.0
-offset_top = 56.0
-offset_right = 565.0
-offset_bottom = 128.0
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = 328.0
+offset_top = -270.0
+offset_right = 552.0
+offset_bottom = -198.0
+grow_horizontal = 2
+grow_vertical = 0
 
-[node name="SelectGarage" type="Sprite2D" parent="Select" unique_id=785591092]
+[node name="SelectGarage" type="Sprite2D" parent="Select" unique_id=553051740]
 position = Vector2(112, 31.999992)
 scale = Vector2(0.23787978, 0.19645292)
-texture = ExtResource("8_sjabv")
+texture = ExtResource("10_rijse")
 
-[node name="Garage" type="Label" parent="Select" unique_id=508781657]
+[node name="Garage" type="Label" parent="Select" unique_id=242931793]
 layout_mode = 1
 anchors_preset = -1
 anchor_left = 0.5
@@ -1092,20 +1106,16 @@ offset_top = -36.0
 offset_right = 94.0
 offset_bottom = 28.0
 theme_override_constants/outline_size = 2
-theme_override_fonts/font = SubResource("FontVariation_sjabv")
+theme_override_fonts/font = SubResource("FontVariation_38032")
 theme_override_font_sizes/font_size = 28
 text = "select.garage"
 horizontal_alignment = 1
 vertical_alignment = 1
-metadata/_edit_use_anchors_ = true
 
-[connection signal="pressed" from="Settings" to="." method="_on_Settings_pressed"]
 [connection signal="pressed" from="Profile" to="." method="_on_Profile_pressed"]
-[connection signal="pressed" from="Car1" to="." method="_on_Car_pressed"]
 [connection signal="pressed" from="Car1" to="." method="_on_car_1_pressed"]
 [connection signal="pressed" from="Car2" to="." method="_on_car_2_pressed"]
 [connection signal="pressed" from="Car2/Lock" to="." method="_on_lock_pressed"]
 [connection signal="pressed" from="Car3" to="." method="_on_car_3_pressed"]
 [connection signal="pressed" from="Car3/Lock" to="." method="_on_lock2_pressed"]
 [connection signal="pressed" from="Select" to="." method="_on_select_pressed"]
-[connection signal="toggled" from="Select" to="." method="_on_select_toggled"]
