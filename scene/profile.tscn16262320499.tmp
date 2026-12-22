@@ -1,0 +1,462 @@
+[gd_scene format=3 uid="uid://sk2dsn7qmxxk"]
+
+[ext_resource type="Script" uid="uid://dkuftjtcnetg3" path="res://scripts/profile.gd" id="1_afvmk"]
+[ext_resource type="Texture2D" uid="uid://cpcyhuw40dpbj" path="res://image/BG.png" id="2_ff18c"]
+[ext_resource type="Texture2D" uid="uid://811xhvc0tehm" path="res://image/Сlose.png" id="3_lo3pn"]
+[ext_resource type="Texture2D" uid="uid://dkkgnw75s8sbu" path="res://image/BG_Button.png" id="5_rg0tn"]
+[ext_resource type="Texture2D" uid="uid://ddvjqtu0m6sr2" path="res://image/profile/John.jpeg" id="7_rg0tn"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_6pmnr"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_qa2gp"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_pukvj"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_xg6vf"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_gnvis"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_fe0fs"]
+bg_color = Color(0.047058824, 0.05882353, 0.08235294, 1)
+corner_radius_top_left = 2
+corner_radius_top_right = 2
+corner_radius_bottom_right = 2
+corner_radius_bottom_left = 2
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_iw436"]
+bg_color = Color(0.9372549, 0.6862745, 0.19215687, 1)
+corner_radius_top_left = 2
+corner_radius_top_right = 2
+corner_radius_bottom_right = 2
+corner_radius_bottom_left = 2
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_4syrj"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_fe0fs"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_iw436"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_ypiid"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_rg0tn"]
+
+[node name="Profile" type="Control" unique_id=941666588]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_afvmk")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1903822834]
+layout_mode = 0
+offset_left = -2414.0
+offset_top = -556.0
+offset_right = 1586.0
+offset_bottom = 644.0
+scale = Vector2(1.5, 1.5)
+color = Color(0, 0, 0, 0.3529412)
+
+[node name="BG_Img" type="TextureRect" parent="." unique_id=684627891]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -576.0
+offset_top = -496.0
+offset_right = 576.0
+offset_bottom = 496.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2_ff18c")
+
+[node name="Profile" type="Label" parent="BG_Img" unique_id=1725887225]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -159.0
+offset_top = -274.0
+offset_right = 151.0
+offset_bottom = -211.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/font_size = 45
+text = "title.profile"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Close" type="Button" parent="BG_Img" unique_id=1092854106]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.725
+anchor_top = 0.23700002
+anchor_right = 0.771
+anchor_bottom = 0.28800002
+offset_left = -0.2000122
+offset_top = -0.104019165
+offset_right = 0.14123535
+offset_bottom = 0.41503906
+grow_horizontal = 0
+theme_override_styles/normal = SubResource("StyleBoxEmpty_6pmnr")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_qa2gp")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_pukvj")
+theme_override_styles/disabled = SubResource("StyleBoxEmpty_xg6vf")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_gnvis")
+
+[node name="Close_Img" type="TextureRect" parent="BG_Img/Close" unique_id=1165835972]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -39.666626
+offset_top = -40.555527
+offset_right = 984.3334
+offset_bottom = 983.44446
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(0.08, 0.08)
+mouse_filter = 2
+texture = ExtResource("3_lo3pn")
+
+[node name="username" type="Label" parent="BG_Img" unique_id=2078510365]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -152.0
+offset_top = -180.0
+offset_right = 21.913086
+offset_bottom = -138.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/font_size = 30
+text = "USerName"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Avatar" type="Sprite2D" parent="BG_Img/username" unique_id=396121914]
+position = Vector2(-64, 40)
+scale = Vector2(0.109375015, 0.109375015)
+texture = ExtResource("7_rg0tn")
+
+[node name="Level_bar" type="ProgressBar" parent="BG_Img/username" unique_id=1885836733]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.044000003
+anchor_top = 0.28100002
+anchor_right = 0.96400005
+anchor_bottom = 0.32000002
+offset_left = 64.347824
+offset_top = 36.197998
+offset_right = 295.6521
+offset_bottom = 50.794
+grow_horizontal = 2
+scale = Vector2(0.92, 1)
+theme_override_font_sizes/font_size = 1
+theme_override_styles/background = SubResource("StyleBoxFlat_fe0fs")
+theme_override_styles/fill = SubResource("StyleBoxFlat_iw436")
+max_value = 500.0
+value = 50.0
+
+[node name="Level" type="Label" parent="BG_Img/username/Level_bar" unique_id=92190953]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -256.52173
+offset_top = -16.117
+offset_right = -195.65216
+offset_bottom = 19.883
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/font_size = 20
+text = "lv 99"
+
+[node name="Achievements" type="Label" parent="BG_Img" unique_id=664527587]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -112.0
+offset_top = -76.0
+offset_right = 71.0
+offset_bottom = -52.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Best_Lap_Time" type="Label" parent="BG_Img/Achievements" unique_id=2085635567]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = 44.5
+offset_top = 20.0
+offset_right = 205.5
+offset_bottom = 43.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "best_lap_time.profile"
+
+[node name="BestLapTimeLabel" type="Label" parent="BG_Img/Achievements/Best_Lap_Time" unique_id=1796247459]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = 111.5
+offset_top = -11.5
+offset_right = 272.5
+offset_bottom = 11.5
+grow_horizontal = 2
+grow_vertical = 2
+text = "---"
+
+[node name="Current_Rating" type="Label" parent="BG_Img/Achievements" unique_id=934663621]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = 44.5
+offset_top = 52.0
+offset_right = 210.5
+offset_bottom = 75.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "current_rating.profile"
+
+[node name="CurrentRatingLabel2" type="Label" parent="BG_Img/Achievements/Current_Rating" unique_id=61411250]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = 109.0
+offset_top = -11.5
+offset_right = 270.0
+offset_bottom = 11.5
+grow_horizontal = 2
+grow_vertical = 2
+text = "---"
+
+[node name="Max_Rating" type="Label" parent="BG_Img/Achievements" unique_id=189934153]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = 44.5
+offset_top = 84.0
+offset_right = 210.5
+offset_bottom = 107.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "Max_rating.profile"
+
+[node name="MaxRatingLabel3" type="Label" parent="BG_Img/Achievements/Max_Rating" unique_id=171901615]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = 109.0
+offset_top = -11.5
+offset_right = 270.0
+offset_bottom = 11.5
+grow_horizontal = 2
+grow_vertical = 2
+text = "---"
+
+[node name="Time_Player" type="Label" parent="BG_Img/Achievements" unique_id=657537451]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -251.5
+offset_top = 20.0
+offset_right = -105.5
+offset_bottom = 43.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "time_player.profile"
+
+[node name="PlayTimeLabel" type="Label" parent="BG_Img/Achievements/Time_Player" unique_id=1723021530]
+layout_mode = 0
+offset_left = 192.0
+offset_right = 331.0
+offset_bottom = 23.0
+text = "---"
+
+[node name="Reces_Player" type="Label" parent="BG_Img/Achievements" unique_id=2112608498]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -251.5
+offset_top = 52.0
+offset_right = -99.5
+offset_bottom = 75.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "reces_player.profile"
+
+[node name="RacesLabel" type="Label" parent="BG_Img/Achievements/Reces_Player" unique_id=243138061]
+layout_mode = 0
+offset_left = 192.0
+offset_right = 232.0
+offset_bottom = 23.0
+text = "---"
+
+[node name="Victories" type="Label" parent="BG_Img/Achievements" unique_id=1567017619]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -251.5
+offset_top = 84.0
+offset_right = -99.5
+offset_bottom = 107.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "victories.profile"
+
+[node name="VictoriesLabel" type="Label" parent="BG_Img/Achievements/Victories" unique_id=1783766842]
+layout_mode = 0
+offset_left = 192.0
+offset_right = 232.0
+offset_bottom = 23.0
+text = "---"
+
+[node name="Win_Rate" type="Label" parent="BG_Img/Achievements" unique_id=1500284248]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -251.5
+offset_top = 116.0
+offset_right = -99.5
+offset_bottom = 139.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "win_rate.profile"
+
+[node name="WinsLabel" type="Label" parent="BG_Img/Achievements/Win_Rate" unique_id=360939846]
+layout_mode = 0
+offset_left = 192.0
+offset_right = 232.0
+offset_bottom = 23.0
+text = "---"
+
+[node name="Podium_Finiches" type="Label" parent="BG_Img/Achievements" unique_id=1317422273]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -251.5
+offset_top = 148.0
+offset_right = -69.5
+offset_bottom = 171.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "podium_finiches.profile"
+
+[node name="PodiumLabel" type="Label" parent="BG_Img/Achievements/Podium_Finiches" unique_id=1608576761]
+layout_mode = 0
+offset_left = 192.0
+offset_right = 232.0
+offset_bottom = 23.0
+text = "---"
+
+[node name="Total_Earnings" type="Label" parent="BG_Img/Achievements" unique_id=361024460]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -251.5
+offset_top = 180.0
+offset_right = -69.5
+offset_bottom = 203.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "total_earnings.profile"
+
+[node name="MoneyLabel" type="Label" parent="BG_Img/Achievements/Total_Earnings" unique_id=1562458708]
+layout_mode = 0
+offset_left = 192.0
+offset_right = 232.0
+offset_bottom = 23.0
+text = "---"
+
+[node name="Save_Img" type="TextureRect" parent="BG_Img" unique_id=716420494]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -208.0
+offset_top = 132.0
+offset_right = 1381.0
+offset_bottom = 804.0
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(0.25, 0.25)
+texture = ExtResource("5_rg0tn")
+
+[node name="Save" type="Button" parent="BG_Img/Save_Img" unique_id=2131676114]
+layout_mode = 0
+offset_left = 300.0
+offset_top = 216.0
+offset_right = 1280.0
+offset_bottom = 464.0
+theme_override_styles/normal = SubResource("StyleBoxEmpty_4syrj")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_fe0fs")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_iw436")
+theme_override_styles/disabled = SubResource("StyleBoxEmpty_ypiid")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_rg0tn")
+
+[node name="Save2" type="Label" parent="BG_Img/Save_Img" unique_id=1030814182]
+layout_mode = 0
+offset_left = 300.0
+offset_top = 216.0
+offset_right = 1280.0
+offset_bottom = 468.0
+theme_override_font_sizes/font_size = 125
+text = "edit"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[connection signal="pressed" from="BG_Img/Close" to="." method="_on_close_pressed"]

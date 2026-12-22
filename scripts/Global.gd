@@ -25,6 +25,7 @@ var player_gold: int = 0
 var player_diamonds: int = 0
 var player_xp: int = 0
 var player_level: int = 1
+var xp_spent = 0
 var track_best_lap_times: Dictionary = {}
 
 var selected_track_index: int = 0
@@ -228,9 +229,11 @@ func load_user():
 			player_diamonds = int(file.get_value("player", "diamonds"))
 		else:
 			player_diamonds = 0
+			
 		player_xp = int(file.get_value("player", "xp", 0))
 		track_best_lap_times = file.get_value("player", "track_best_lap_times", {})
 		player_level = _calculate_level(player_xp)
+		
 	else:
 		player_gold = 0
 		player_diamonds = 0
@@ -238,9 +241,10 @@ func load_user():
 		player_level = 1
 		track_best_lap_times = {}
 
+
 func _calculate_level(total_xp: int) -> int:
 	var level: int = 1
-	var xp_spent: int = 0
+	xp_spent = 0
 	while total_xp >= xp_spent + level * 250:
 		xp_spent += level * 250
 		level += 1

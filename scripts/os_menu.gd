@@ -8,6 +8,9 @@ var track1_scene = preload("res://scene/Track1.tscn")
 var track2_scene = preload("res://scene/Track2.tscn")
 var track3_scene = preload("res://scene/Track3.tscn")
 
+var profile_scene = preload("res://scene/profile.tscn")
+
+
 var current_car: int = 0
 
 
@@ -206,6 +209,7 @@ func _on_engine_4_mouse_entered() -> void:
 func _on_engine_4_mouse_exited() -> void:
 	$Stats/Braking_bar.value = 0
 
+
 func _on_race_pressed() -> void:
 	Global.play_SOUND_StartRace()
 	
@@ -222,11 +226,15 @@ func _on_race_pressed() -> void:
 			print("Unknown track index: ", Global.selected_track_index)
 
 
-var profile_scene = preload("res://scene/profile.tscn")
-var profile: Control = null
-
 func _on_profile_pressed() -> void:
-	if not is_instance_valid(profile):
-		profile = profile_scene.instantiate()
-		add_child(profile)
-		profile.position = Vector2.ZERO
+	Global.play_SOUND_Click()
+	
+	var profile_instance = profile_scene.instantiate()
+	get_tree().current_scene.add_child(profile_instance)
+	
+	#var profile: Control = null
+	#
+	#if not is_instance_valid(profile):
+		#profile = profile_scene.instantiate()
+		#add_child(profile)
+		#profile.position = Vector2.ZERO
