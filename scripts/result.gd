@@ -44,14 +44,14 @@ func _build_interface() -> void:
 	center.add_child(content)
 
 	var heading := Label.new()
-	heading.text = "Результаты гонки"
+	heading.text = tr("title.result")
 	heading.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
 	heading.add_theme_font_size_override("font_size", 28)
 	heading.add_theme_color_override("font_color", TEXT_MAIN)
 	content.add_child(heading)
 
 	var position_label := Label.new()
-	position_label.text = "Ваша позиция: %s" % str(data.get("position", "-"))
+	position_label.text = "%s %s" % [tr("your_pos.result"), str(data.get("position", "-"))]
 	position_label.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
 	position_label.add_theme_font_size_override("font_size", 24)
 	position_label.add_theme_color_override("font_color", ACCENT)
@@ -61,45 +61,45 @@ func _build_interface() -> void:
 	columns.add_theme_constant_override("separation", 18)
 	content.add_child(columns)
 
-	var stats_panel := _make_panel("Статистика трассы")
+	var stats_panel := _make_panel(tr("track_stats.result"))
 	stats_panel.size_flags_horizontal = Control.SIZE_EXPAND_FILL
 	columns.add_child(stats_panel)
 	var stats_body: VBoxContainer = stats_panel.get_child(0) as VBoxContainer
 
-	_add_row(stats_body, "Трасса", str(data.get("track_name", "—")))
-	_add_row(stats_body, "Общее время", str(data.get("total_time", "—")))
-	_add_row(stats_body, "Самый быстрый круг", str(data.get("fastest_lap", "—")))
-	_add_row(stats_body, "Позиция", "%s / %s" % [
+	_add_row(stats_body, tr("track.result"), str(data.get("track_name", "—")))
+	_add_row(stats_body, tr("total_time.result"), str(data.get("total_time", "—")))
+	_add_row(stats_body, tr("fastest_lap.result"), str(data.get("fastest_lap", "—")))
+	_add_row(stats_body, tr("position.result"), "%s / %s" % [
 		str(data.get("position", "—")),
 		str(int(data.get("opponent_count", 0)) + 1)
 	])
 
-	_add_subheading(stats_body, "Соперники")
+	_add_subheading(stats_body, tr("opponents.result"))
 	var opponents: Array = data.get("opponents", [])
 	if opponents.is_empty():
-		_add_row(stats_body, "Боты", "Нет данных")
+		_add_row(stats_body, tr("bots.result"), tr("no_data.result"))
 	else:
 		for opponent in opponents:
 			var bot_name: String = str(opponent.get("name", "Bot"))
 			var bot_position: int = int(opponent.get("position", 0))
-			_add_row(stats_body, bot_name, "%s место" % str(bot_position))
+			_add_row(stats_body, bot_name, "%s %s" % [str(bot_position), tr("place.result")])
 
-	var rewards_panel := _make_panel("Награда")
+	var rewards_panel := _make_panel(tr("reward.result"))
 	rewards_panel.size_flags_horizontal = Control.SIZE_EXPAND_FILL
 	columns.add_child(rewards_panel)
 	var rewards_body: VBoxContainer = rewards_panel.get_child(0) as VBoxContainer
 
-	_add_row(rewards_body, "Базовая награда", "+%s" % str(data.get("base_reward", 0)))
-	_add_row(rewards_body, "Награда за место", "+%s" % str(data.get("place_reward", 0)))
+	_add_row(rewards_body, tr("base_reward.result"), "+%s" % str(data.get("base_reward", 0)))
+	_add_row(rewards_body, tr("place_reward.result"), "+%s" % str(data.get("place_reward", 0)))
 	var total_label := Label.new()
-	total_label.text = "+%s монет" % str(data.get("total_reward", 0))
+	total_label.text = "+%s %s" % [str(data.get("total_reward", 0)), tr("coins.result")]
 	total_label.add_theme_font_size_override("font_size", 30)
 	total_label.add_theme_color_override("font_color", ACCENT)
 	rewards_body.add_child(total_label)
 
-	_add_row(rewards_body, "За завершение", "+%s XP" % str(data.get("base_xp", 0)))
-	_add_row(rewards_body, "За позицию", "+%s XP" % str(data.get("placement_xp", 0)))
-	_add_row(rewards_body, "Личный рекорд", "+%s XP" % str(data.get("record_xp", 0)))
+	_add_row(rewards_body, tr("completion_xp.result"), "+%s XP" % str(data.get("base_xp", 0)))
+	_add_row(rewards_body, tr("placement_xp.result"), "+%s XP" % str(data.get("placement_xp", 0)))
+	_add_row(rewards_body, tr("record_xp.result"), "+%s XP" % str(data.get("record_xp", 0)))
 	var xp_label := Label.new()
 	xp_label.text = "+%s XP" % str(data.get("total_xp", 0))
 	xp_label.add_theme_font_size_override("font_size", 28)
@@ -111,11 +111,11 @@ func _build_interface() -> void:
 	buttons.add_theme_constant_override("separation", 20)
 	content.add_child(buttons)
 
-	var menu_button := _make_button("Выйти в меню")
+	var menu_button := _make_button(tr("menu_btn.result"))
 	menu_button.pressed.connect(_on_menu_pressed)
 	buttons.add_child(menu_button)
 
-	var retry_button := _make_button("Повторить гонку")
+	var retry_button := _make_button(tr("retry_btn.result"))
 	retry_button.pressed.connect(_on_retry_pressed)
 	buttons.add_child(retry_button)
 
